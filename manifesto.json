@@ -1,0 +1,53 @@
+{
+  "base": "As Crônicas de Prilling",
+  "version": "1.1",
+  "updated": "2026-12-08",
+  "repo": "https://github.com/wyller/as-cronicas-de-prilling",
+  "rulebook": "regras.md",
+  "resume": "RECUPERAR_CAMPANHA.md",
+  "state": "estado/atual.json",
+  "events": "historico/eventos.jsonl",
+  "latest_checkpoint": "checkpoints/CP000_PREPARATORIO.json",
+  "game_started": false,
+  "vector_rag_installed": false,
+  "sheets": [
+    {
+      "name": "Prilling",
+      "file": "fichas/Prilling_Ficha_Arcana_v1.3.html",
+      "sha256": "93c102ef080b6e3a36adab34629b83fc021842b9146fa6d226e14d962b577536"
+    },
+    {
+      "name": "Brom",
+      "file": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html",
+      "sha256": "37d14fe84c5abf2f3e9cce2267afca16c801eee937323a095289c642f1867dbb"
+    },
+    {
+      "name": "Seraphina",
+      "file": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html",
+      "sha256": "7568955030caf1229a88f3295a2b214cd8b8954d00e104a9d63d7a1d3b54d1bd"
+    },
+    {
+      "name": "Kael",
+      "file": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html",
+      "sha256": "35d208716d8db1387ed65f34f993058cda561820dc63a89245ebab4ab290ab03"
+    },
+    {
+      "name": "Kito",
+      "file": "fichas/Kito_Registro_Oficial_v1.1.html",
+      "sha256": "b338a5439fa3508109b96d58af3858f13a34f98ab33d8f6d745477a3d20c31d9"
+    },
+    {
+      "name": "Negão",
+      "file": "fichas/Negão_Registro_Oficial_v1.1.html",
+      "sha256": "ec2c27d1fc73bb1c9e74468d9372b1a49f4f4336ee04aa5236bad7e74caa341b"
+    }
+  ],
+  "precedence": [
+    "latest explicit approved user decision",
+    "approved rule",
+    "confirmed chronological event",
+    "dynamic state",
+    "versioned official sheet",
+    "assistant memory"
+  ]
+}

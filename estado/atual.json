@@ -1,0 +1,108 @@
+{
+  "versao": 1,
+  "data_atualizacao": "2026-12-08",
+  "ultimo_evento": "E0000",
+  "sessao": 0,
+  "fase": "preparacao",
+  "data_harptos": null,
+  "hora": null,
+  "local": "Lantan — chegada planejada; localização exata não definida",
+  "grupo_formado": false,
+  "prilling_vivo": true,
+  "personagens": {
+    "Prilling": {
+      "nivel": 1,
+      "xp": 0,
+      "pv": 10,
+      "pv_max": 10,
+      "ca": 12,
+      "ouro_em_pc": 682,
+      "espacos_nivel_1_disponiveis": 2,
+      "inspiracao": false,
+      "exaustao": 0,
+      "condicoes": [],
+      "magias_preparadas": [
+        "Mage Armor",
+        "Shield",
+        "Magic Missile",
+        "Sleep"
+      ],
+      "componentes_familiar": 1,
+      "arcane_recovery_disponivel": true,
+      "racoes": 5,
+      "cantis": 3,
+      "agua_volume": null,
+      "inventario_fonte": "fichas/Prilling_Ficha_Arcana_v1.3.html"
+    },
+    "Brom": {
+      "nivel": 1,
+      "xp": 0,
+      "pv": 14,
+      "pv_max": 14,
+      "ca": 19,
+      "ouro_em_pc": 3490,
+      "exaustao": 0,
+      "condicoes": [],
+      "second_wind": 2,
+      "stonecunning": 2,
+      "racoes": 10,
+      "inventario_fonte": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html"
+    },
+    "Seraphina": {
+      "nivel": 1,
+      "xp": 0,
+      "pv": 10,
+      "pv_max": 10,
+      "ca": 18,
+      "ouro_em_pc": 1500,
+      "espacos_nivel_1_disponiveis": 2,
+      "exaustao": 0,
+      "condicoes": [],
+      "cure_wounds_gratuito": 1,
+      "racoes": 7,
+      "inventario_fonte": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html"
+    },
+    "Kael": {
+      "nivel": 1,
+      "xp": 0,
+      "pv": 10,
+      "pv_max": 10,
+      "ca": 14,
+      "ouro_em_pc": 2400,
+      "exaustao": 0,
+      "condicoes": [],
+      "racoes": 5,
+      "inventario_fonte": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html"
+    },
+    "Kito": {
+      "pv": null,
+      "pv_max": 3,
+      "ca": 11,
+      "estado": "nao_convocada",
+      "papel": "familiar celestial",
+      "fonte": "fichas/Kito_Registro_Oficial_v1.1.html"
+    },
+    "Negao": {
+      "pv": null,
+      "pv_max": 9,
+      "ca": 12,
+      "estado": "nao_convocado",
+      "papel": "familiar celestial",
+      "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
+    }
+  },
+  "missoes": [],
+  "npcs": [],
+  "relacoes": [],
+  "efeitos": [],
+  "iniciativa": null,
+  "cena_atual": null,
+  "pendencias": [
+    "Auditoria independente final das fichas",
+    "Critérios objetivos de ferimentos graves",
+    "Data, hora e local iniciais",
+    "Checkpoint Zero definitivo"
+  ],
+  "ultima_acoes_confirmadas": [],
+  "observacao": "Estado documental de preparação, não partida iniciada. Valores de ouro e peso seguem fichas v1.3/v1.5, sujeitos à reconciliação."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "CP000_PREPARATORIO",
+  "status": "preparacao",
+  "data_real": "2026-12-08",
+  "sessao": 0,
+  "ultimo_evento": "E0000",
+  "nenhuma_cena_iniciada": true,
+  "local_inicial_planejado": "Lantan",
+  "ano_e_hora_ficcionais": null,
+  "personagens": {
+    "Prilling": {
+      "nivel": 1,
+      "pv": 10,
+      "xp": 0,
+      "pc": 682
+    },
+    "Brom": {
+      "nivel": 1,
+      "pv": 14,
+      "xp": 0,
+      "pc": 3490
+    },
+    "Seraphina": {
+      "nivel": 1,
+      "pv": 10,
+      "xp": 0,
+      "pc": 1500
+    },
+    "Kael": {
+      "nivel": 1,
+      "pv": 10,
+      "xp": 0,
+      "pc": 2400
+    },
+    "Kito": {
+      "convocada": false,
+      "pv_max": 3
+    },
+    "Negao": {
+      "convocado": false,
+      "pv_max": 9
+    }
+  },
+  "missao_ativa": null,
+  "grupo_formado": false,
+  "proxima_etapa": "Conferência técnica final, ferimentos graves, tempo e lugar, CP000 definitivo.",
+  "fonte_dinamica": "estado/atual.json",
+  "nao_rollback": true
+}

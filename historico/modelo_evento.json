@@ -1,0 +1,22 @@
+{
+  "id": "E0001",
+  "sessao": 1,
+  "instante_ficcional": null,
+  "tipo": "acao|rolagem|recurso|missao|npc|relacao|deslocamento|correcao",
+  "descricao": "",
+  "actor": "",
+  "recurso": {
+    "antes": null,
+    "depois": null
+  },
+  "rolagem": {
+    "dado": null,
+    "resultado_bruto": null,
+    "modificador": null,
+    "cd": null,
+    "total": null
+  },
+  "consequencia": "",
+  "fonte": "",
+  "confirmado": false
+}
