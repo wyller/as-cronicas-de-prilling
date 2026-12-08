@@ -1,9 +1,9 @@
 {
-  "versao": 3,
+  "versao": 4,
   "data_atualizacao": "2026-12-08",
-  "ultimo_evento": "E0002",
-  "sessao": 0,
-  "fase": "pronta_aguardando_comando_inicio",
+  "ultimo_evento": "E0003",
+  "sessao": 1,
+  "fase": "sessao_em_andamento",
   "data_harptos": "12 Mirtul 1496 DR",
   "hora": "08:00",
   "local": "Lantan, cais mercante de Sambar",
@@ -106,14 +106,26 @@
     }
   },
   "missoes": [],
-  "npcs": [],
+  "npcs": [
+    {
+      "id": "NPC001",
+      "nome": null,
+      "descricao": "Gnomo idoso com cachimbo no cais",
+      "relacao": "desconhecido"
+    }
+  ],
   "relacoes": [],
   "efeitos": [],
   "iniciativa": null,
-  "cena_atual": null,
+  "cena_atual": {
+    "id": "S001_C001",
+    "titulo": "O cais de Sambar",
+    "descricao": "Prilling no cais às 08:00. Estalagem A Engrenagem Dourada à esquerda, comerciantes à direita, mural a 15 m, rua ao interior. Gnomo idoso sentado em caixote fuma cachimbo e pergunta: Mais um recém-chegado, hein? Veio aprender um ofício ou procurar fortuna, rapaz?",
+    "aguardando": "Primeira ação ou resposta de Prilling"
+  },
   "pendencias": [],
   "ultima_acoes_confirmadas": [],
-  "observacao": "Checkpoint oficial aprovado. Nenhuma ação narrativa; aguardar comando explícito de início. Pesos estimados e ressalvas técnicas aceitos.",
+  "observacao": "Sessão iniciada por comando explícito; nenhuma ação do jogador, rolagem ou consumo ainda.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
