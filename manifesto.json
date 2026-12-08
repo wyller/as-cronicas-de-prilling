@@ -1,13 +1,13 @@
 {
   "base": "As Crônicas de Prilling",
-  "version": "1.1",
+  "version": "1.2",
   "updated": "2026-12-08",
   "repo": "https://github.com/wyller/as-cronicas-de-prilling",
   "rulebook": "regras.md",
   "resume": "RECUPERAR_CAMPANHA.md",
   "state": "estado/atual.json",
   "events": "historico/eventos.jsonl",
-  "latest_checkpoint": "checkpoints/CP000_PREPARATORIO.json",
+  "latest_checkpoint": "checkpoints/CP000.json",
   "game_started": false,
   "vector_rag_installed": false,
   "sheets": [
@@ -49,5 +49,6 @@
     "dynamic state",
     "versioned official sheet",
     "assistant memory"
-  ]
+  ],
+  "checkpoint_status": "aguardando_aprovacao_final"
 }

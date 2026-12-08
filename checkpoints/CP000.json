@@ -1,0 +1,144 @@
+{
+  "id": "CP000",
+  "status": "aguardando_aprovacao_final",
+  "data_real": "2026-12-08",
+  "sessao": 0,
+  "nenhuma_cena_iniciada": true,
+  "ultimo_evento": "E0001",
+  "estado": {
+    "versao": 2,
+    "data_atualizacao": "2026-12-08",
+    "ultimo_evento": "E0001",
+    "sessao": 0,
+    "fase": "aguardando_aprovacao_final",
+    "data_harptos": null,
+    "hora": null,
+    "local": "Lantan — chegada planejada; localização exata não definida",
+    "grupo_formado": false,
+    "prilling_vivo": true,
+    "personagens": {
+      "Prilling": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 10,
+        "pv_max": 10,
+        "ca": 12,
+        "ouro_em_pc": 682,
+        "espacos_nivel_1_disponiveis": 2,
+        "inspiracao": false,
+        "exaustao": 0,
+        "condicoes": [],
+        "magias_preparadas": [
+          "Mage Armor",
+          "Shield",
+          "Magic Missile",
+          "Sleep"
+        ],
+        "componentes_familiar": 1,
+        "arcane_recovery_disponivel": true,
+        "racoes": 5,
+        "cantis": 3,
+        "agua_volume": null,
+        "inventario_fonte": "fichas/Prilling_Ficha_Arcana_v1.3.html"
+      },
+      "Brom": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 14,
+        "pv_max": 14,
+        "ca": 19,
+        "ouro_em_pc": 3490,
+        "exaustao": 0,
+        "condicoes": [],
+        "second_wind": 2,
+        "stonecunning": 2,
+        "racoes": 10,
+        "inventario_fonte": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html"
+      },
+      "Seraphina": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 10,
+        "pv_max": 10,
+        "ca": 18,
+        "ouro_em_pc": 1500,
+        "espacos_nivel_1_disponiveis": 2,
+        "exaustao": 0,
+        "condicoes": [],
+        "cure_wounds_gratuito": 1,
+        "racoes": 7,
+        "inventario_fonte": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html"
+      },
+      "Kael": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 10,
+        "pv_max": 10,
+        "ca": 14,
+        "ouro_em_pc": 2400,
+        "exaustao": 0,
+        "condicoes": [],
+        "racoes": 5,
+        "inventario_fonte": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html"
+      },
+      "Kito": {
+        "pv": null,
+        "pv_max": 3,
+        "ca": 11,
+        "estado": "nao_convocada",
+        "papel": "familiar celestial",
+        "fonte": "fichas/Kito_Registro_Oficial_v1.1.html"
+      },
+      "Negao": {
+        "pv": null,
+        "pv_max": 9,
+        "ca": 12,
+        "estado": "nao_convocado",
+        "papel": "familiar celestial",
+        "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
+      }
+    },
+    "missoes": [],
+    "npcs": [],
+    "relacoes": [],
+    "efeitos": [],
+    "iniciativa": null,
+    "cena_atual": null,
+    "pendencias": [
+      "Aprovação final do jogador: ferimentos, cenário, cantis e ressalvas técnicas"
+    ],
+    "ultima_acoes_confirmadas": [],
+    "observacao": "Checkpoint candidato, sem ação narrativa. Fichas HTML preservadas; revisão e esclarecimentos em auditoria/REVISAO_FINAL.md. Valores propostos não aplicados antes da aprovação.",
+    "preparacao_proposta": {
+      "ano_DR": 1496,
+      "mes": "Mirtul",
+      "dia": 12,
+      "hora": "08:00",
+      "estacao": "primavera",
+      "local": "Lantan, cais mercante de Sambar",
+      "clima": "Nublado, brisa marítima, 22 °C",
+      "status": "proposta do mestre; nenhuma cena iniciada",
+      "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
+    }
+  },
+  "mundo_proposto": {
+    "ano_DR": 1496,
+    "mes": "Mirtul",
+    "dia": 12,
+    "hora": "08:00",
+    "estacao": "primavera",
+    "local": "Lantan, cais mercante de Sambar",
+    "clima": "Nublado, brisa marítima, 22 °C",
+    "status": "proposta do mestre; nenhuma cena iniciada",
+    "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
+  },
+  "agua_proposta_pintas": {
+    "Prilling": 12,
+    "Brom": 4,
+    "Seraphina": 0,
+    "Kael": 4
+  },
+  "regras_ferimentos": "regras/FERIMENTOS_GRAVES_PROPOSTA.md",
+  "auditoria": "auditoria/REVISAO_FINAL.md",
+  "nao_rollback": true
+}

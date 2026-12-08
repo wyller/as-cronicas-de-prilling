@@ -1,9 +1,9 @@
 {
-  "versao": 1,
+  "versao": 2,
   "data_atualizacao": "2026-12-08",
-  "ultimo_evento": "E0000",
+  "ultimo_evento": "E0001",
   "sessao": 0,
-  "fase": "preparacao",
+  "fase": "aguardando_aprovacao_final",
   "data_harptos": null,
   "hora": null,
   "local": "Lantan — chegada planejada; localização exata não definida",
@@ -98,11 +98,19 @@
   "iniciativa": null,
   "cena_atual": null,
   "pendencias": [
-    "Auditoria independente final das fichas",
-    "Critérios objetivos de ferimentos graves",
-    "Data, hora e local iniciais",
-    "Checkpoint Zero definitivo"
+    "Aprovação final do jogador: ferimentos, cenário, cantis e ressalvas técnicas"
   ],
   "ultima_acoes_confirmadas": [],
-  "observacao": "Estado documental de preparação, não partida iniciada. Valores de ouro e peso seguem fichas v1.3/v1.5, sujeitos à reconciliação."
+  "observacao": "Checkpoint candidato, sem ação narrativa. Fichas HTML preservadas; revisão e esclarecimentos em auditoria/REVISAO_FINAL.md. Valores propostos não aplicados antes da aprovação.",
+  "preparacao_proposta": {
+    "ano_DR": 1496,
+    "mes": "Mirtul",
+    "dia": 12,
+    "hora": "08:00",
+    "estacao": "primavera",
+    "local": "Lantan, cais mercante de Sambar",
+    "clima": "Nublado, brisa marítima, 22 °C",
+    "status": "proposta do mestre; nenhuma cena iniciada",
+    "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
+  }
 }
