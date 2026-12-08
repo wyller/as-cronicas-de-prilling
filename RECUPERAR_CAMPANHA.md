@@ -18,3 +18,6 @@
 - Não há segredo narrativo persistente fora do que foi explicitamente armazenado. Em repositório público, manter apenas informações apropriadas ao jogador.
 ## Condição especial
 A campanha acompanha **a vida de Prilling**, mas ele **não tem vantagem mecânica**. Morte definitiva encerra a história e recebe epílogo, não um personagem substituto.
+
+## Atualização oficial
+Consultar `manifesto.json` para localizar o checkpoint vigente. CP000_OFICIAL aprovado; aguardar comando explícito de início. CP000 e CP000_PREPARATORIO são registros históricos.

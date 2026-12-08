@@ -16,3 +16,6 @@ Campanha solo de D&D 2024 em Forgotten Realms, ambientada inicialmente em Lantan
 **Status:** preparação; nenhuma sessão iniciada. A base documental não constitui banco vetorial RAG ou sincronização automática.
 
 **Privacidade:** o repositório foi identificado como **público** em 8/12/2026. Não guardar segredos de campanha, respostas de mistérios ou anotações confidenciais do mestre neste repositório enquanto estiver público.
+
+## Status vigente
+Checkpoint Zero oficial aprovado. Campanha pronta, aguardando comando de início. Consulte `manifesto.json` e `RECUPERAR_CAMPANHA.md`.

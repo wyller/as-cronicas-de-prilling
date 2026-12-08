@@ -1,12 +1,12 @@
 {
-  "versao": 2,
+  "versao": 3,
   "data_atualizacao": "2026-12-08",
-  "ultimo_evento": "E0001",
+  "ultimo_evento": "E0002",
   "sessao": 0,
-  "fase": "aguardando_aprovacao_final",
-  "data_harptos": null,
-  "hora": null,
-  "local": "Lantan — chegada planejada; localização exata não definida",
+  "fase": "pronta_aguardando_comando_inicio",
+  "data_harptos": "12 Mirtul 1496 DR",
+  "hora": "08:00",
+  "local": "Lantan, cais mercante de Sambar",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
@@ -31,8 +31,10 @@
       "arcane_recovery_disponivel": true,
       "racoes": 5,
       "cantis": 3,
-      "agua_volume": null,
-      "inventario_fonte": "fichas/Prilling_Ficha_Arcana_v1.3.html"
+      "agua_volume": 12,
+      "inventario_fonte": "fichas/Prilling_Ficha_Arcana_v1.3.html",
+      "agua_unidade": "pintas",
+      "kit_curandeiro_usos": 10
     },
     "Brom": {
       "nivel": 1,
@@ -46,7 +48,11 @@
       "second_wind": 2,
       "stonecunning": 2,
       "racoes": 10,
-      "inventario_fonte": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html"
+      "inventario_fonte": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html",
+      "agua_volume": 4,
+      "agua_unidade": "pintas",
+      "cantis": 1,
+      "kit_curandeiro_usos": 10
     },
     "Seraphina": {
       "nivel": 1,
@@ -60,7 +66,11 @@
       "condicoes": [],
       "cure_wounds_gratuito": 1,
       "racoes": 7,
-      "inventario_fonte": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html"
+      "inventario_fonte": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html",
+      "agua_volume": 0,
+      "agua_unidade": "pintas",
+      "cantis": 0,
+      "oleo": 0
     },
     "Kael": {
       "nivel": 1,
@@ -72,7 +82,11 @@
       "exaustao": 0,
       "condicoes": [],
       "racoes": 5,
-      "inventario_fonte": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html"
+      "inventario_fonte": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html",
+      "agua_volume": 4,
+      "agua_unidade": "pintas",
+      "cantis": 1,
+      "esclarecimento_equipamento": "lanterna com capuz em vez de lamparina"
     },
     "Kito": {
       "pv": null,
@@ -97,12 +111,10 @@
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": null,
-  "pendencias": [
-    "Aprovação final do jogador: ferimentos, cenário, cantis e ressalvas técnicas"
-  ],
+  "pendencias": [],
   "ultima_acoes_confirmadas": [],
-  "observacao": "Checkpoint candidato, sem ação narrativa. Fichas HTML preservadas; revisão e esclarecimentos em auditoria/REVISAO_FINAL.md. Valores propostos não aplicados antes da aprovação.",
-  "preparacao_proposta": {
+  "observacao": "Checkpoint oficial aprovado. Nenhuma ação narrativa; aguardar comando explícito de início. Pesos estimados e ressalvas técnicas aceitos.",
+  "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
     "dia": 12,
@@ -110,7 +122,7 @@
     "estacao": "primavera",
     "local": "Lantan, cais mercante de Sambar",
     "clima": "Nublado, brisa marítima, 22 °C",
-    "status": "proposta do mestre; nenhuma cena iniciada",
+    "status": "aprovado; nenhuma cena iniciada",
     "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
   }
 }
