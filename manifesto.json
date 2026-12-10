@@ -1,6 +1,6 @@
 {
   "base": "As Crônicas de Prilling",
-  "version": "1.4",
+  "version": "1.5",
   "updated": "2026-12-09",
   "repo": "https://github.com/wyller/as-cronicas-de-prilling",
   "rulebook": "regras.md",
@@ -52,5 +52,8 @@
     "assistant memory"
   ],
   "checkpoint_status": "pausa em combate, rodada 2, turno guarda 1",
-  "current_character": "consulta/Prilling_nivel4_estado.md"
+  "current_character": "consulta/Prilling_nivel4_estado.md",
+  "current_character_html": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
+  "rules_reference": "referencias/DND_2024.md",
+  "combat_checklist": "regras/CHECKLIST_COMBATE.md"
 }
