@@ -1,40 +1,56 @@
 {
-  "versao": 4,
-  "data_atualizacao": "2026-12-08",
-  "ultimo_evento": "E0003",
-  "sessao": 1,
-  "fase": "sessao_em_andamento",
-  "data_harptos": "12 Mirtul 1496 DR",
-  "hora": "08:00",
-  "local": "Lantan, cais mercante de Sambar",
+  "versao": 5,
+  "data_atualizacao": "2026-12-09",
+  "ultimo_evento": "E0005",
+  "sessao": null,
+  "fase": "pausa_em_combate",
+  "data_harptos": null,
+  "hora": null,
+  "local": "Sambar, laboratório subterrâneo dos esgotos, nível inferior, Setor de Descarte",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
     "Prilling": {
-      "nivel": 1,
-      "xp": 0,
-      "pv": 10,
-      "pv_max": 10,
-      "ca": 12,
-      "ouro_em_pc": 682,
-      "espacos_nivel_1_disponiveis": 2,
-      "inspiracao": false,
-      "exaustao": 0,
-      "condicoes": [],
-      "magias_preparadas": [
-        "Mage Armor",
-        "Shield",
-        "Magic Missile",
-        "Sleep"
+      "nivel": 4,
+      "pv": 28,
+      "pv_max": 37,
+      "ca": 15,
+      "inteligencia": 16,
+      "destreza": 14,
+      "forca": 8,
+      "proficiencia": 2,
+      "ataque_magico": 5,
+      "cd": 13,
+      "xp_ultimo_confirmado": 2825,
+      "xp_pendente": "E-07 e ratos; não concedido ainda",
+      "espacos": {
+        "1": 2,
+        "2": 2
+      },
+      "talento": "Conjurador de Guerra (declaração explícita; ficha anterior contradiz com Tocado pelas Fadas)",
+      "concentracao": "Luzes Dançantes; teste de concentração após danos não registrado, auditar sem retroagir unilateralmente",
+      "armadura_arcana": "ativa, duração restante desconhecida",
+      "reacao": "Escudo Arcano usado na rodada 1; recuperada no início do turno de Prilling",
+      "iniciativa_calculada": 5,
+      "iniciativa_combate_preservada": 3,
+      "magias_preparadas": null,
+      "truques_conhecidos": [
+        "Raio de Fogo",
+        "Toque Chocante",
+        "Mão Mágica",
+        "Consertar",
+        "Prestidigitação",
+        "Luzes Dançantes"
       ],
-      "componentes_familiar": 1,
-      "arcane_recovery_disponivel": true,
-      "racoes": 5,
-      "cantis": 3,
-      "agua_volume": 12,
-      "inventario_fonte": "fichas/Prilling_Ficha_Arcana_v1.3.html",
-      "agua_unidade": "pintas",
-      "kit_curandeiro_usos": 10
+      "magias_escolhidas_nivel4": [
+        "Área Escorregadia",
+        "Nuvem de Adagas"
+      ],
+      "ouro_atual": null,
+      "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
+      "manipulacao_temporal_atual": null,
+      "espacos_nivel_1_disponiveis": 2,
+      "espacos_nivel_2_disponiveis": 2
     },
     "Brom": {
       "nivel": 1,
@@ -97,35 +113,98 @@
       "fonte": "fichas/Kito_Registro_Oficial_v1.1.html"
     },
     "Negao": {
-      "pv": null,
+      "pv": 9,
       "pv_max": 9,
       "ca": 12,
-      "estado": "nao_convocado",
+      "estado": "convocado, atrás de Prilling; último PV conhecido",
       "papel": "familiar celestial",
       "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
     }
   },
-  "missoes": [],
+  "missoes": [
+    "Pedreira concluída",
+    "Estação da Costa: resgates concluídos, origem dos cristais aberta",
+    "Esgotos: investigação em andamento, um trabalhador resgatado, dois mortos/presumidos mortos",
+    "Escolta e grimório: ofertas não aceitas"
+  ],
   "npcs": [
-    {
-      "id": "NPC001",
-      "nome": null,
-      "descricao": "Gnomo idoso com cachimbo no cais",
-      "relacao": "desconhecido"
-    }
+    "Mirabel",
+    "Eldrin",
+    "Tobin",
+    "Lina",
+    "Garrik",
+    "Helena",
+    "Darius (morto)",
+    "Edmund",
+    "Alaric (isolado)",
+    "Orven",
+    "Oswald",
+    "Elias (detalhes pendentes)",
+    "dois guardas atuais"
   ],
   "relacoes": [],
-  "efeitos": [],
-  "iniciativa": null,
-  "cena_atual": {
-    "id": "S001_C001",
-    "titulo": "O cais de Sambar",
-    "descricao": "Prilling no cais às 08:00. Estalagem A Engrenagem Dourada à esquerda, comerciantes à direita, mural a 15 m, rua ao interior. Gnomo idoso sentado em caixote fuma cachimbo e pergunta: Mais um recém-chegado, hein? Veio aprender um ofício ou procurar fortuna, rapaz?",
-    "aguardando": "Primeira ação ou resposta de Prilling"
+  "efeitos": [
+    "Armadura Arcana ativa; duração incerta",
+    "Luzes Dançantes narradas ativas; concentração não auditada"
+  ],
+  "iniciativa": {
+    "rodada": 2,
+    "ordem": [
+      [
+        "ratos",
+        13
+      ],
+      [
+        "guarda 1",
+        10
+      ],
+      [
+        "guarda 2",
+        8
+      ],
+      [
+        "Prilling",
+        3
+      ]
+    ],
+    "proximo": "turno do guarda 1",
+    "ratos": {
+      "mortos": 2,
+      "vivos": 1,
+      "ca": 12,
+      "ultimo_vivo_dano": 0,
+      "posicao": "aproximadamente 3 m de Prilling conforme última narração"
+    },
+    "guardas": [
+      {
+        "id": 1,
+        "dano_acumulado": 12,
+        "reacao": "usada nesta rodada; recupera no início do próprio turno"
+      },
+      {
+        "id": 2,
+        "dano_acumulado": 0
+      }
+    ],
+    "negao": "atrás, protegido; nunca enviado à frente",
+    "posicao": "Prilling recuou 9 m em direção aos guardas; distâncias exatas restantes não registradas"
   },
-  "pendencias": [],
-  "ultima_acoes_confirmadas": [],
-  "observacao": "Sessão iniciada por comando explícito; nenhuma ação do jogador, rolagem ou consumo ainda.",
+  "cena_atual": {
+    "titulo": "Setor de Descarte",
+    "descricao": "Dois ratos mortos, um vivo ileso a cerca de 3m. Prilling recuou 9m. Dois guardas presentes, Negão protegido atrás.",
+    "aguardando": "Turno normal do guarda 1, rodada 2; não executar até jogador retomar."
+  },
+  "pendencias": [
+    "Histórico anterior ao trecho disponível, data/hora ficcional, ouro, inventário completo, XP de recompensas, lista de magias preparadas, ficha HTML nível 4 e divergência de talento, duração dos efeitos, concentração, estatísticas completas dos NPCs. Não inventar nem restaurar valores do cais.",
+    "Rolagens NPC anteriores foram anunciadas mas não verificadas por gerador; preservar resultados narrados, usar gerador real daqui em diante.",
+    "Mestre controla NPCs e inimigos sem pedir ordens a cada turno; jogador rola Prilling; anunciar dado, modificador, CA, dano, reações, movimento e concentração. Não reiniciar cena nem retroceder. Confirmar checkpoint antes de narrar.",
+    "Iniciativa de Cronurgia deveria ser +5 (DES2 INT3), mas ordem atual preservada. Negão não teve iniciativa registrada. Testes de concentração omitidos após 5 e 4 dano. Não alterar combate sem autorização."
+  ],
+  "ultima_acoes_confirmadas": [
+    "Rodada 1: iniciativa Prilling 3, guardas 10 e 8, ratos 13. Ataques ratos 19 (Escudo), 21 (5 dano), 15 (errou). Guarda 1 causou 6. Mísseis Mágicos: 4 matou ferido, 5+2 no segundo. Recuo 9 m: AdO 12 errou, 17 acertou por 4. Rodada 2: guarda 1 AdO 19, dano 6 matou segundo rato. Pausa antes do turno normal do guarda 1.",
+    "Encerramento solicitado pelo jogador: nenhuma ação adicional, nenhum descanso. Negão nunca vai na frente; mestre controla NPCs, jogador rola Prilling, informar números, aplicar AdO e concentração, perguntar antes de terminar turno do jogador."
+  ],
+  "observacao": "Estado do cais substituído; não retornar a checkpoints antigos.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",

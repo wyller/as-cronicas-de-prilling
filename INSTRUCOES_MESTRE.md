@@ -21,3 +21,6 @@ Atualizar `estado/atual.json`, diário, missões, NPCs, locais, relações, inve
 Não revelar informações que Prilling desconhece. Não colocar anotações ocultas de mestre em repo público. Se for preciso manter verdade secreta persistente, usar mecanismo privado separado, rastreável, ou acordo explícito sobre revelar ao usuário. Nunca fingir lembrar de um segredo não salvo.
 ## Morte
 Se Prilling morrer definitivamente por regras e fatos do jogo, **termina a crônica** com epílogo; checkpoints não revertem mortes.
+
+## Protocolo obrigatório de combate
+Antes de cada ação: conferir iniciativa, alcance, cobertura, movimento restante, ação, bônus, reação, concentração, PV e recursos. AdO ao sair voluntariamente do alcance de inimigo visível; reação recupera no início do próprio turno. Dano durante concentração exige salvaguarda CON CD10 ou metade do dano, o maior; Conjurador de Guerra dá vantagem. Escudo dura até início do próximo turno. Não encerrar turno de Prilling sem confirmação. Mestre decide NPCs sem pedir autorização a cada ação; usar RNG real e anunciar dados, modificadores, CA, dano. Negão nunca enviado à frente. Não dar dicas táticas não solicitadas. Não corrigir retroativamente sem autorização.

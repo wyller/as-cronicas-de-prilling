@@ -13,9 +13,9 @@ Campanha solo de D&D 2024 em Forgotten Realms, ambientada inicialmente em Lantan
 - `INSTRUCOES_MESTRE.md`: protocolo de leitura e atualização.
 - `PENDENCIAS.md`: pontos ainda não definidos ou auditados.
 
-**Status:** preparação; nenhuma sessão iniciada. A base documental não constitui banco vetorial RAG ou sincronização automática.
+**Status:** campanha em andamento, pausada no Setor de Descarte.
 
 **Privacidade:** o repositório foi identificado como **público** em 8/12/2026. Não guardar segredos de campanha, respostas de mistérios ou anotações confidenciais do mestre neste repositório enquanto estiver público.
 
 ## Status vigente
-Checkpoint Zero oficial aprovado. Campanha pronta, aguardando comando de início. Consulte `manifesto.json` e `RECUPERAR_CAMPANHA.md`.
+Checkpoint vigente CP002, nível 4, rodada 2, turno do guarda 1. Consulte `manifesto.json` e `RECUPERAR_CAMPANHA.md`.
