@@ -1,20 +1,20 @@
 {
-  "versao": 6,
+  "versao": 7,
   "data_atualizacao": "2026-12-10",
-  "ultimo_evento": "E0006",
+  "ultimo_evento": "E0007",
   "sessao": null,
-  "fase": "pausa_em_combate",
+  "fase": "pausa_investigacao",
   "data_harptos": null,
-  "hora": null,
-  "local": "Sambar, laboratório subterrâneo dos esgotos, nível inferior, Setor de Descarte",
+  "hora": "manhã, horário exato não confirmado",
+  "local": "Sambar, Arquivos dos Investigadores, biblioteca, balcão principal",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
     "Prilling": {
       "nivel": 4,
-      "pv": 28,
+      "pv": 37,
       "pv_max": 37,
-      "ca": 15,
+      "ca": 12,
       "inteligencia": 16,
       "destreza": 14,
       "forca": 8,
@@ -24,13 +24,13 @@
       "xp_ultimo_confirmado": 2825,
       "xp_pendente": "E-07 e ratos; não concedido ainda",
       "espacos": {
-        "1": 2,
-        "2": 2
+        "1": 4,
+        "2": 3
       },
       "talento": "Tocado pelas Fadas (instrução explícita de salvamento e ficha v1.4; CP002 registrou escolha posterior de Conjurador de Guerra — conflito histórico documentado)",
-      "concentracao": "Luzes Dançantes; teste de concentração após danos não registrado, auditar sem retroagir unilateralmente",
-      "armadura_arcana": "ativa, duração restante desconhecida",
-      "reacao": "Escudo Arcano usado na rodada 1; recuperada no início do turno de Prilling",
+      "concentracao": null,
+      "armadura_arcana": "expirada",
+      "reacao": "disponível",
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
       "magias_preparadas": null,
@@ -48,9 +48,9 @@
       ],
       "ouro_atual": null,
       "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
-      "manipulacao_temporal_atual": null,
-      "espacos_nivel_1_disponiveis": 2,
-      "espacos_nivel_2_disponiveis": 2,
+      "manipulacao_temporal_atual": 2,
+      "espacos_nivel_1_disponiveis": 4,
+      "espacos_nivel_2_disponiveis": 3,
       "talentos": [
         "Resiliente (CON), regra de mesa",
         "Tocado pelas Fadas"
@@ -60,8 +60,8 @@
         "Passo Nebuloso"
       ],
       "usos_gratuitos_talento_atual": {
-        "Comando": null,
-        "Passo Nebuloso": null
+        "Comando": 1,
+        "Passo Nebuloso": 1
       },
       "usos_gratuitos_talento_ultimo_registro_arquivos": {
         "Comando": 1,
@@ -79,7 +79,16 @@
       },
       "ficha_original_nivel4": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
       "ficha_snapshot": "Arquivos; PV37/37 e espaços completos históricos, não valores atuais",
-      "pv_ultimo_registro_arquivos": 37
+      "pv_ultimo_registro_arquivos": 37,
+      "ouro_provisorio_po": 2,
+      "inventario_novo": [
+        "Bolsa de Contenção",
+        "adaga comum",
+        "pergaminhos Invisibilidade, Teia, Contramágica",
+        "medalhão arcano",
+        "chaves do laboratório (8 relatadas)",
+        "frascos vazios"
+      ]
     },
     "Brom": {
       "nivel": 1,
@@ -145,7 +154,7 @@
       "pv": 9,
       "pv_max": 9,
       "ca": 12,
-      "estado": "convocado, atrás de Prilling; último PV conhecido",
+      "estado": "convocado, junto de Prilling",
       "papel": "familiar celestial",
       "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
     }
@@ -153,8 +162,10 @@
   "missoes": [
     "Pedreira concluída",
     "Estação da Costa: resgates concluídos, origem dos cristais aberta",
-    "Esgotos: investigação em andamento, um trabalhador resgatado, dois mortos/presumidos mortos; Elias também resgatado do laboratório; investigar comandos externos e outras possíveis vítimas",
-    "Escolta e grimório: ofertas não aceitas"
+    "Esgotos: operação de resgate concluída; investigação e cura pendentes com Mirabel; Prilling guarda chaves e retornará quando chamado",
+    "Grimório desaparecido: investigação iniciada, recompensa 60 PO",
+    "Escolta: oferta 50 PO, quatro dias ida e volta, parte amanhã",
+    "Pescadores desaparecidos: oferta 80 PO, dois desaparecidos há dois dias"
   ],
   "npcs": [
     "Mirabel",
@@ -172,71 +183,24 @@
     "dois guardas atuais"
   ],
   "relacoes": [],
-  "efeitos": [
-    "Armadura Arcana ativa; duração incerta",
-    "Luzes Dançantes narradas ativas; concentração não auditada"
-  ],
-  "iniciativa": {
-    "rodada": 2,
-    "ordem": [
-      [
-        "ratos",
-        13
-      ],
-      [
-        "guarda 1",
-        10
-      ],
-      [
-        "guarda 2",
-        8
-      ],
-      [
-        "Prilling",
-        3
-      ]
-    ],
-    "proximo": "turno do guarda 1",
-    "ratos": {
-      "mortos": 2,
-      "vivos": 1,
-      "ca": 12,
-      "ultimo_vivo_dano": 0,
-      "posicao": "aproximadamente 3 m de Prilling conforme última narração"
-    },
-    "guardas": [
-      {
-        "id": 1,
-        "dano_acumulado": 12,
-        "reacao": "usada nesta rodada; recupera no início do próprio turno"
-      },
-      {
-        "id": 2,
-        "dano_acumulado": 0
-      }
-    ],
-    "negao": "atrás, protegido; nunca enviado à frente",
-    "posicao": "Prilling recuou 9 m em direção aos guardas; distâncias exatas restantes não registradas"
-  },
+  "efeitos": [],
+  "iniciativa": null,
   "cena_atual": {
-    "titulo": "Setor de Descarte",
-    "descricao": "Dois ratos mortos, um vivo ileso a cerca de 3m. Prilling recuou 9m. Dois guardas presentes, Negão protegido atrás.",
-    "aguardando": "Turno normal do guarda 1, rodada 2; não executar até jogador retomar."
+    "titulo": "O Grimório Desaparecido",
+    "descricao": "Prilling e Negão conversam com dois assistentes (jovem meio-elfa e humano grisalho); Orven aguarda afastado. Ambos relaxaram após Prilling tranquilizá-los.",
+    "aguardando": "Próxima pergunta de Prilling aos assistentes."
   },
   "pendencias": [
-    "Data/hora ficcional, histórico integral anterior, saldo e carga atuais, inventário completo, XP de recompensas após 2825, preparação normal completa, duração de Armadura Arcana e Luzes Dançantes, Manipulação Temporal e usos gratuitos do talento atuais, estatísticas completas dos NPCs.",
-    "Talento: Tocado pelas Fadas consta na ficha localizada e instrução explícita de salvamento; CP002 registrou Conjurador de Guerra como escolha posterior. Não aplicar os dois nem refazer rolagens; eventual divergência na progressão precisa de confirmação do jogador antes de aplicar vantagens de Conjurador de Guerra.",
-    "Concentração: testes omitidos após 5 e 4 de dano; não corrigir retroativamente sem autorização. Iniciativa Cronurgia calculada +5 (DES2 INT3); preservar ordem narrada atual. Negão não teve iniciativa registrada.",
-    "Rolagens NPC anteriores anunciadas sem verificação de RNG; preservar resultados, usar gerador real daqui em diante. Confirmar checkpoint antes de narrar; mestre controla NPCs; jogador rola Prilling; não terminar turno sem autorização.",
-    "Arrombar: CD12 narrada na transcrição; resultado não recuperado. Saldo final após custo100 PO não reconciliado. Identidade da chave da porta reforçada, dos pergaminhos/cristal/frascos, entrega posterior das evidências e contagem das moedas pendentes.",
-    "Último checkpoint jogado é o Setor de Descarte CP002; os Arquivos são um momento anterior. CP003 apenas reconcilia documentação sem ação adicional."
+    "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
+    "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento Tocado pelas Fadas preservado; conflito histórico Conjurador de Guerra não resolvido.",
+    "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens."
   ],
   "ultima_acoes_confirmadas": [
-    "Rodada 1: iniciativa Prilling 3, guardas 10 e 8, ratos 13. Ataques ratos 19 (Escudo), 21 (5 dano), 15 (errou). Guarda 1 causou 6. Mísseis Mágicos: 4 matou ferido, 5+2 no segundo. Recuo 9 m: AdO 12 errou, 17 acertou por 4. Rodada 2: guarda 1 AdO 19, dano 6 matou segundo rato. Pausa antes do turno normal do guarda 1.",
-    "Encerramento solicitado pelo jogador: nenhuma ação adicional, nenhum descanso. Negão nunca vai na frente; mestre controla NPCs, jogador rola Prilling, informar números, aplicar AdO e concentração, perguntar antes de terminar turno do jogador.",
-    "E0006: recuperação documental do checkpoint dos Arquivos e ficha v1.4; nenhum turno, descanso ou rolagem adicional executado."
+    "Descanso longo de 8h nos Arquivos, refeição e alojamento gratuitos.",
+    "Investigação da estante: 2+5=7, sem pista conclusiva. Negão Percepção com vantagem 5 e 2, +5=10, sem cheiro distinto.",
+    "Assistentes afirmam ronda conjunta, fechaduras normais, depois alojamentos; humano nervoso por risco de perder posto; ambos tranquilizados por Prilling."
   ],
-  "observacao": "CP003 é revisão documental do ponto de pausa CP002, não nova cena. Não regressar aos Arquivos ou ao cais. PV atuais 28/37; 37/37 é registro anterior nos Arquivos.",
+  "observacao": "CP004 substitui pausa anterior; nenhuma ação após encerramento.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
@@ -249,6 +213,6 @@
     "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
   },
   "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
-  "checkpoint_vigente": "checkpoints/CP003_2026-12-10.json",
+  "checkpoint_vigente": "checkpoints/CP004_2026-12-10.json",
   "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json"
 }
