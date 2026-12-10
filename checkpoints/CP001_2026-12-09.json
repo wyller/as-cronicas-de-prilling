@@ -1,0 +1,82 @@
+{
+  "data_real": "2026-12-09",
+  "status": "pausa em combate; reconstrução parcial da sessão",
+  "local": "Sambar, laboratório subterrâneo dos esgotos, nível inferior, Setor de Descarte",
+  "prilling": {
+    "nivel": 4,
+    "pv": 28,
+    "pv_max": 37,
+    "ca": 15,
+    "inteligencia": 16,
+    "destreza": 14,
+    "forca": 8,
+    "proficiencia": 2,
+    "ataque_magico": 5,
+    "cd": 13,
+    "xp_ultimo_confirmado": 2825,
+    "xp_pendente": "E-07 e ratos; não concedido ainda",
+    "espacos": {
+      "1": 2,
+      "2": 2
+    },
+    "talento": "Conjurador de Guerra (declaração explícita; ficha anterior contradiz com Tocado pelas Fadas)",
+    "concentracao": "Luzes Dançantes; teste de concentração após danos não registrado, auditar sem retroagir unilateralmente",
+    "armadura_arcana": "ativa, duração restante desconhecida",
+    "reacao": "Escudo Arcano usado na rodada 1; recuperada no início do turno de Prilling"
+  },
+  "combate": {
+    "rodada": 2,
+    "ordem": [
+      [
+        "ratos",
+        13
+      ],
+      [
+        "guarda 1",
+        10
+      ],
+      [
+        "guarda 2",
+        8
+      ],
+      [
+        "Prilling",
+        3
+      ]
+    ],
+    "proximo": "turno do guarda 1",
+    "ratos": {
+      "mortos": 2,
+      "vivos": 1,
+      "ca": 12,
+      "ultimo_vivo_dano": 0,
+      "posicao": "aproximadamente 3 m de Prilling conforme última narração"
+    },
+    "guardas": [
+      {
+        "id": 1,
+        "dano_acumulado": 12,
+        "reacao": "usada nesta rodada; recupera no início do próprio turno"
+      },
+      {
+        "id": 2,
+        "dano_acumulado": 0
+      }
+    ],
+    "negao": "atrás, protegido; nunca enviado à frente",
+    "posicao": "Prilling recuou 9 m em direção aos guardas; distâncias exatas restantes não registradas"
+  },
+  "eventos": [
+    "Arquivos: nível 4; intenção de comprar Rubi do Mago de Guerra para adaga em Sambar, sem compra.",
+    "Retorno aos esgotos com dois guardas e Negão. E-09 adormecida; placa rúnica indica comandos externos. Sala A: dois frascos verdes. Câmara de Elias: anotação sobre transferência de cobaias.",
+    "Baú secreto aberto com Arrombar (1 espaço de segundo círculo): bolsa de moedas não contadas, dois pergaminhos, cristal azul, caderno preto, chave de prata de três dentes. Recolhidos.",
+    "E-07 derrotado em três rodadas, 34 de dano acumulado, guarda 1 sofreu 12. Ficha E-07, três seringas vazias, dois fragmentos verdes, placa óssea recolhidos para Mirabel.",
+    "Túnel estreito leva ao Setor de Descarte; tocha lançada, três ruídos de ratos e grade. Entrada alternativa por escadaria e grade entreaberta. Prilling avançou sozinho, guardas e Negão atrás. Furtividade falhou; três ratos menores.",
+    "Rodada 1: iniciativa Prilling 3, guardas 10 e 8, ratos 13. Ataques ratos 19 (Escudo), 21 (5 dano), 15 (errou). Guarda 1 causou 6. Mísseis Mágicos: 4 matou ferido, 5+2 no segundo. Recuo 9 m: AdO 12 errou, 17 acertou por 4. Rodada 2: guarda 1 AdO 19, dano 6 matou segundo rato. Pausa antes do turno normal do guarda 1."
+  ],
+  "pendencias": [
+    "Histórico anterior ao trecho disponível, data/hora ficcional, ouro, inventário completo, XP de recompensas, lista de magias preparadas, ficha HTML nível 4 e divergência de talento, duração dos efeitos, concentração, estatísticas completas dos NPCs. Não inventar nem restaurar valores do cais.",
+    "Rolagens NPC anteriores foram anunciadas mas não verificadas por gerador; preservar resultados narrados, usar gerador real daqui em diante.",
+    "Mestre controla NPCs e inimigos sem pedir ordens a cada turno; jogador rola Prilling; anunciar dado, modificador, CA, dano, reações, movimento e concentração. Não reiniciar cena nem retroceder. Confirmar checkpoint antes de narrar."
+  ]
+}
