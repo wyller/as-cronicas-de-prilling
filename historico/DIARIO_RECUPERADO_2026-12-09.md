@@ -29,3 +29,7 @@
 14. Rodada 1: iniciativa Prilling 3, guardas 10 e 8, ratos 13. Ataques ratos 19 (Escudo), 21 (5 dano), 15 (errou). Guarda 1 causou 6. Mísseis Mágicos: 4 matou ferido, 5+2 no segundo. Recuo 9 m: AdO 12 errou, 17 acertou por 4. Rodada 2: guarda 1 AdO 19, dano 6 matou segundo rato. Pausa antes do turno normal do guarda 1.
 
 15. Encerramento solicitado pelo jogador: nenhuma ação adicional, nenhum descanso. Negão nunca vai na frente; mestre controla NPCs, jogador rola Prilling, informar números, aplicar AdO e concentração, perguntar antes de terminar turno do jogador.
+
+## Complemento posterior de recuperação (não avanço narrativo)
+
+Ver [E0006 — complemento cronológico](DIARIO_RECUPERADO_2026-12-10_COMPLEMENTO.md) para Elias, Arquivos, ficha original, Arrombar e testes da exploração. A escolha de talento no item 9 permanece como registro histórico conflitante; prevalece para a ficha vigente a instrução explícita de salvamento: Tocado pelas Fadas, sem refazer combate.

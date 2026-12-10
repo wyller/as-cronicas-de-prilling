@@ -1,13 +1,13 @@
 {
   "base": "As Crônicas de Prilling",
-  "version": "1.5",
-  "updated": "2026-12-09",
+  "version": "1.6",
+  "updated": "2026-12-10",
   "repo": "https://github.com/wyller/as-cronicas-de-prilling",
   "rulebook": "regras.md",
   "resume": "RECUPERAR_CAMPANHA.md",
   "state": "estado/atual.json",
   "events": "historico/eventos.jsonl",
-  "latest_checkpoint": "checkpoints/CP002_2026-12-09.json",
+  "latest_checkpoint": "checkpoints/CP003_2026-12-10.json",
   "game_started": true,
   "vector_rag_installed": false,
   "sheets": [
@@ -41,6 +41,13 @@
       "name": "Negão",
       "file": "fichas/Negão_Registro_Oficial_v1.1.html",
       "sha256": "ec2c27d1fc73bb1c9e74468d9372b1a49f4f4336ee04aa5236bad7e74caa341b"
+    },
+    {
+      "name": "Prilling nível 4",
+      "file": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
+      "sha256": "b3ad0c89d2502f0e8536354a4cd2cce8b8f4e7d14ef7735913f681eef80866a4",
+      "status": "HTML original v1.4 recuperada integralmente; snapshot histórico nos Arquivos; para recursos dinâmicos ler estado/atual.json",
+      "git_blob": "71dd2e23131bfb5328d663920f566539b4123f14"
     }
   ],
   "precedence": [
@@ -51,9 +58,11 @@
     "versioned official sheet",
     "assistant memory"
   ],
-  "checkpoint_status": "pausa em combate, rodada 2, turno guarda 1",
+  "checkpoint_status": "CP003 documental: mesma pausa de CP002, Setor de Descarte, rodada 2, guarda 1",
   "current_character": "consulta/Prilling_nivel4_estado.md",
-  "current_character_html": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
+  "current_character_html": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
   "rules_reference": "referencias/DND_2024.md",
-  "combat_checklist": "regras/CHECKLIST_COMBATE.md"
+  "combat_checklist": "regras/CHECKLIST_COMBATE.md",
+  "historical_archives_checkpoint": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json",
+  "reconstructed_sheet_previous": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html"
 }

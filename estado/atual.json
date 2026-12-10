@@ -1,7 +1,7 @@
 {
-  "versao": 5,
-  "data_atualizacao": "2026-12-09",
-  "ultimo_evento": "E0005",
+  "versao": 6,
+  "data_atualizacao": "2026-12-10",
+  "ultimo_evento": "E0006",
   "sessao": null,
   "fase": "pausa_em_combate",
   "data_harptos": null,
@@ -27,7 +27,7 @@
         "1": 2,
         "2": 2
       },
-      "talento": "Conjurador de Guerra (declaração explícita; ficha anterior contradiz com Tocado pelas Fadas)",
+      "talento": "Tocado pelas Fadas (instrução explícita de salvamento e ficha v1.4; CP002 registrou escolha posterior de Conjurador de Guerra — conflito histórico documentado)",
       "concentracao": "Luzes Dançantes; teste de concentração após danos não registrado, auditar sem retroagir unilateralmente",
       "armadura_arcana": "ativa, duração restante desconhecida",
       "reacao": "Escudo Arcano usado na rodada 1; recuperada no início do turno de Prilling",
@@ -50,7 +50,36 @@
       "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
       "manipulacao_temporal_atual": null,
       "espacos_nivel_1_disponiveis": 2,
-      "espacos_nivel_2_disponiveis": 2
+      "espacos_nivel_2_disponiveis": 2,
+      "talentos": [
+        "Resiliente (CON), regra de mesa",
+        "Tocado pelas Fadas"
+      ],
+      "magias_talento_sempre_preparadas": [
+        "Comando",
+        "Passo Nebuloso"
+      ],
+      "usos_gratuitos_talento_atual": {
+        "Comando": null,
+        "Passo Nebuloso": null
+      },
+      "usos_gratuitos_talento_ultimo_registro_arquivos": {
+        "Comando": 1,
+        "Passo Nebuloso": 1
+      },
+      "magias_preparadas_ultimo_registro_parcial": [
+        "Arrombar",
+        "Passo Nebuloso",
+        "Comando (talento)"
+      ],
+      "arrombar": {
+        "estado": "transcrita e preparada no lugar de Imagem Espelhada nos Arquivos; conjurada no baú",
+        "custo_po": 100,
+        "cd_transcricao_narrada": 12
+      },
+      "ficha_original_nivel4": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
+      "ficha_snapshot": "Arquivos; PV37/37 e espaços completos históricos, não valores atuais",
+      "pv_ultimo_registro_arquivos": 37
     },
     "Brom": {
       "nivel": 1,
@@ -124,7 +153,7 @@
   "missoes": [
     "Pedreira concluída",
     "Estação da Costa: resgates concluídos, origem dos cristais aberta",
-    "Esgotos: investigação em andamento, um trabalhador resgatado, dois mortos/presumidos mortos",
+    "Esgotos: investigação em andamento, um trabalhador resgatado, dois mortos/presumidos mortos; Elias também resgatado do laboratório; investigar comandos externos e outras possíveis vítimas",
     "Escolta e grimório: ofertas não aceitas"
   ],
   "npcs": [
@@ -139,7 +168,7 @@
     "Alaric (isolado)",
     "Orven",
     "Oswald",
-    "Elias (detalhes pendentes)",
+    "Elias (resgatado, consciente, estável, sob observação dos Investigadores; dois cristais vitais)",
     "dois guardas atuais"
   ],
   "relacoes": [],
@@ -195,16 +224,19 @@
     "aguardando": "Turno normal do guarda 1, rodada 2; não executar até jogador retomar."
   },
   "pendencias": [
-    "Histórico anterior ao trecho disponível, data/hora ficcional, ouro, inventário completo, XP de recompensas, lista de magias preparadas, ficha HTML nível 4 e divergência de talento, duração dos efeitos, concentração, estatísticas completas dos NPCs. Não inventar nem restaurar valores do cais.",
-    "Rolagens NPC anteriores foram anunciadas mas não verificadas por gerador; preservar resultados narrados, usar gerador real daqui em diante.",
-    "Mestre controla NPCs e inimigos sem pedir ordens a cada turno; jogador rola Prilling; anunciar dado, modificador, CA, dano, reações, movimento e concentração. Não reiniciar cena nem retroceder. Confirmar checkpoint antes de narrar.",
-    "Iniciativa de Cronurgia deveria ser +5 (DES2 INT3), mas ordem atual preservada. Negão não teve iniciativa registrada. Testes de concentração omitidos após 5 e 4 dano. Não alterar combate sem autorização."
+    "Data/hora ficcional, histórico integral anterior, saldo e carga atuais, inventário completo, XP de recompensas após 2825, preparação normal completa, duração de Armadura Arcana e Luzes Dançantes, Manipulação Temporal e usos gratuitos do talento atuais, estatísticas completas dos NPCs.",
+    "Talento: Tocado pelas Fadas consta na ficha localizada e instrução explícita de salvamento; CP002 registrou Conjurador de Guerra como escolha posterior. Não aplicar os dois nem refazer rolagens; eventual divergência na progressão precisa de confirmação do jogador antes de aplicar vantagens de Conjurador de Guerra.",
+    "Concentração: testes omitidos após 5 e 4 de dano; não corrigir retroativamente sem autorização. Iniciativa Cronurgia calculada +5 (DES2 INT3); preservar ordem narrada atual. Negão não teve iniciativa registrada.",
+    "Rolagens NPC anteriores anunciadas sem verificação de RNG; preservar resultados, usar gerador real daqui em diante. Confirmar checkpoint antes de narrar; mestre controla NPCs; jogador rola Prilling; não terminar turno sem autorização.",
+    "Arrombar: CD12 narrada na transcrição; resultado não recuperado. Saldo final após custo100 PO não reconciliado. Identidade da chave da porta reforçada, dos pergaminhos/cristal/frascos, entrega posterior das evidências e contagem das moedas pendentes.",
+    "Último checkpoint jogado é o Setor de Descarte CP002; os Arquivos são um momento anterior. CP003 apenas reconcilia documentação sem ação adicional."
   ],
   "ultima_acoes_confirmadas": [
     "Rodada 1: iniciativa Prilling 3, guardas 10 e 8, ratos 13. Ataques ratos 19 (Escudo), 21 (5 dano), 15 (errou). Guarda 1 causou 6. Mísseis Mágicos: 4 matou ferido, 5+2 no segundo. Recuo 9 m: AdO 12 errou, 17 acertou por 4. Rodada 2: guarda 1 AdO 19, dano 6 matou segundo rato. Pausa antes do turno normal do guarda 1.",
-    "Encerramento solicitado pelo jogador: nenhuma ação adicional, nenhum descanso. Negão nunca vai na frente; mestre controla NPCs, jogador rola Prilling, informar números, aplicar AdO e concentração, perguntar antes de terminar turno do jogador."
+    "Encerramento solicitado pelo jogador: nenhuma ação adicional, nenhum descanso. Negão nunca vai na frente; mestre controla NPCs, jogador rola Prilling, informar números, aplicar AdO e concentração, perguntar antes de terminar turno do jogador.",
+    "E0006: recuperação documental do checkpoint dos Arquivos e ficha v1.4; nenhum turno, descanso ou rolagem adicional executado."
   ],
-  "observacao": "Estado do cais substituído; não retornar a checkpoints antigos.",
+  "observacao": "CP003 é revisão documental do ponto de pausa CP002, não nova cena. Não regressar aos Arquivos ou ao cais. PV atuais 28/37; 37/37 é registro anterior nos Arquivos.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
@@ -216,5 +248,7 @@
     "status": "aprovado; nenhuma cena iniciada",
     "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
   },
-  "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html"
+  "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
+  "checkpoint_vigente": "checkpoints/CP003_2026-12-10.json",
+  "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json"
 }

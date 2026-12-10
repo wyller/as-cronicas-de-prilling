@@ -20,6 +20,8 @@
 A campanha acompanha **a vida de Prilling**, mas ele **não tem vantagem mecânica**. Morte definitiva encerra a história e recebe epílogo, não um personagem substituto.
 
 ## Atualização oficial
-Consultar `manifesto.json` para localizar o checkpoint vigente. CP002 vigente: Setor de Descarte, rodada 2, turno do guarda 1. Nunca reiniciar no cais ou em sessão anterior. CP000 e CP000_PREPARATORIO são registros históricos.
+Consultar `manifesto.json` para localizar o checkpoint vigente. CP003 vigente: revisão documental de CP002, Setor de Descarte, rodada 2, turno do guarda 1. O checkpoint dos Arquivos foi recuperado como histórico, anterior ao retorno ao laboratório; não usar para regressão. Nunca reiniciar no cais ou em sessão anterior. CP000 e CP000_PREPARATORIO são registros históricos.
 
 Antes de narrar, apresentar PV28/37, CA15, espaços 2/4 e 2/3, um rato vivo, dois guardas e Negão atrás. Confirmar com jogador. Não executar ações na pausa.
+
+Ficha original nível 4 recuperada: `fichas/Prilling_Ficha_Arcana_Nivel4.html` (snapshot nos Arquivos, PV37/37). Para recursos de combate prevalece `estado/atual.json` (PV28/37). Tocado pelas Fadas consta da ficha e da instrução explícita de salvamento; não acumular Conjurador de Guerra, nem refazer resultados do combate. Ver pendências e E0006.

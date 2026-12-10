@@ -1,0 +1,61 @@
+{
+  "id": "CP_ARQUIVOS_2026-12-09_RECUPERADO",
+  "tipo": "checkpoint_historico_reconstruido",
+  "vigente": false,
+  "data_real": "2026-12-09",
+  "local": "Sambar, Arquivos dos Investigadores",
+  "momento": "Após resgate de Elias, descanso, avanço ao nível 4 e preparação para retorno ao laboratório; anterior a CP002",
+  "prilling": {
+    "nivel": 4,
+    "xp": 2825,
+    "xp_proximo": 6500,
+    "pv": 37,
+    "pv_max": 37,
+    "inteligencia": 16,
+    "ataque_magico": 5,
+    "cd": 13,
+    "espacos": {
+      "1": 4,
+      "2": 3
+    },
+    "talento": "Tocado pelas Fadas",
+    "magias_talento": [
+      "Comando",
+      "Passo Nebuloso"
+    ],
+    "usos_gratuitos_ficha": {
+      "Comando": 1,
+      "Passo Nebuloso": 1
+    },
+    "truque_novo": "Luzes Dançantes",
+    "magias_novas": [
+      "Área Escorregadia",
+      "Nuvem de Adagas"
+    ],
+    "arrombar": "transcrita; preparada no lugar de Imagem Espelhada",
+    "ouro_atual": null
+  },
+  "negao": {
+    "pv": 9,
+    "pv_max": 9,
+    "ativo": true
+  },
+  "kito": {
+    "ativo": false
+  },
+  "aliados": [
+    "Mirabel",
+    "dois guardas"
+  ],
+  "elias": "consciente, estável, sob observação; dois cristais vitais próximos",
+  "fonte": [
+    "fichas/Prilling_Ficha_Arcana_Nivel4.html",
+    "conversas recuperadas da sessão de 09/12",
+    "instrução explícita do jogador de salvamento"
+  ],
+  "observacoes": [
+    "Ficha registra o estado nos Arquivos, não os recursos posteriores em combate.",
+    "Não restaurar como checkpoint atual sem comando explícito de retrocesso.",
+    "Data/hora ficcional e inventário final não recuperados integralmente."
+  ]
+}

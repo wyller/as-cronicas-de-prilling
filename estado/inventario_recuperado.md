@@ -21,3 +21,6 @@ Baú secreto aberto com Arrombar (1 espaço de segundo círculo): bolsa de moeda
 E-07 derrotado em três rodadas, 34 de dano acumulado, guarda 1 sofreu 12. Ficha E-07, três seringas vazias, dois fragmentos verdes, placa óssea recolhidos para Mirabel.
 
 Saldo atual, peso, rações e consumíveis não reconciliados; não assumir valores antigos. Evidências do baú, dois frascos verdes, ficha E-07, três seringas, dois fragmentos verdes e placa óssea recolhidos para Mirabel.
+
+## Complemento E0006
+Mirabel recebeu documentos e 12 cristais (5 grandes e 7 pequenos). Dois cristais vitais permaneceram próximos a Elias; sobreposição de contagem não reconciliada. Arrombar transcrita por 100 PO. Bolsa de moedas do baú não contada; pergaminhos, cristal azul e frascos verdes não identificados. Não duplicar itens registrados acima; entrega posterior e saldo atual não confirmados.

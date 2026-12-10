@@ -1,13 +1,12 @@
-# Pendências
-Nenhuma aprovação inicial pendente. Aguardar comando explícito de início da primeira sessão.
-- Pesos estimados e auditoria visual/individual não concluída, ressalvas aceitas pelo jogador.
-- Repositório público; não armazenar segredos do mestre. RAG vetorial não instalado.
-- Vínculo duplo: detalhes somente após missão e nível 5.
+# Pendências — CP003 (10/12/2026)
 
-## Pendências vigentes CP002 (substituem status de preparação)
-- Histórico anterior ao trecho disponível, data/hora ficcional, ouro, inventário completo, XP de recompensas, lista de magias preparadas, ficha HTML nível 4 e divergência de talento, duração dos efeitos, concentração, estatísticas completas dos NPCs. Não inventar nem restaurar valores do cais.
-- Rolagens NPC anteriores foram anunciadas mas não verificadas por gerador; preservar resultados narrados, usar gerador real daqui em diante.
-- Mestre controla NPCs e inimigos sem pedir ordens a cada turno; jogador rola Prilling; anunciar dado, modificador, CA, dano, reações, movimento e concentração. Não reiniciar cena nem retroceder. Confirmar checkpoint antes de narrar.
-- Iniciativa de Cronurgia deveria ser +5 (DES2 INT3), mas ordem atual preservada. Negão não teve iniciativa registrada. Testes de concentração omitidos após 5 e 4 dano. Não alterar combate sem autorização.
-- Ficha HTML reconstruída disponível; original nível4 não encontrada na busca de arquivos.
-- Referência oficial SRD adicionada por link; PDF não incorporado ao repositório.
+A campanha já começou. Ficha original nível 4 localizada e incorporada, com retrato preservado. CP002 e auditorias antigas mantidos; CP003 não avança a narrativa.
+
+- Data/hora ficcional, histórico integral anterior, saldo e carga atuais, inventário completo, XP de recompensas após 2825, preparação normal completa, duração de Armadura Arcana e Luzes Dançantes, Manipulação Temporal e usos gratuitos do talento atuais, estatísticas completas dos NPCs.
+- Talento: Tocado pelas Fadas consta na ficha localizada e instrução explícita de salvamento; CP002 registrou Conjurador de Guerra como escolha posterior. Não aplicar os dois nem refazer rolagens; eventual divergência na progressão precisa de confirmação do jogador antes de aplicar vantagens de Conjurador de Guerra.
+- Concentração: testes omitidos após 5 e 4 de dano; não corrigir retroativamente sem autorização. Iniciativa Cronurgia calculada +5 (DES2 INT3); preservar ordem narrada atual. Negão não teve iniciativa registrada.
+- Rolagens NPC anteriores anunciadas sem verificação de RNG; preservar resultados, usar gerador real daqui em diante. Confirmar checkpoint antes de narrar; mestre controla NPCs; jogador rola Prilling; não terminar turno sem autorização.
+- Arrombar: CD12 narrada na transcrição; resultado não recuperado. Saldo final após custo100 PO não reconciliado. Identidade da chave da porta reforçada, dos pergaminhos/cristal/frascos, entrega posterior das evidências e contagem das moedas pendentes.
+- Último checkpoint jogado é o Setor de Descarte CP002; os Arquivos são um momento anterior. CP003 apenas reconcilia documentação sem ação adicional.
+- Pesos estimados e auditoria individual não concluída; regras de ferimentos e familiares preservadas. Vínculo duplo não desbloqueado; detalhes somente após missão e nível 5.
+- Repositório público: não salvar segredos do mestre. RAG vetorial não instalado; SRD oficial referenciado por link, não incorporado.

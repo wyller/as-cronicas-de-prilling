@@ -18,4 +18,9 @@ Campanha solo de D&D 2024 em Forgotten Realms, ambientada inicialmente em Lantan
 **Privacidade:** o repositório foi identificado como **público** em 8/12/2026. Não guardar segredos de campanha, respostas de mistérios ou anotações confidenciais do mestre neste repositório enquanto estiver público.
 
 ## Status vigente
-Checkpoint vigente CP002, nível 4, rodada 2, turno do guarda 1. Consulte `manifesto.json` e `RECUPERAR_CAMPANHA.md`.
+Checkpoint vigente CP003 (reconciliação documental de CP002), nível 4, rodada 2, turno do guarda 1. A ficha original nível 4 foi recuperada; o checkpoint dos Arquivos é histórico, não substitui a pausa posterior. Consulte `manifesto.json` e `RECUPERAR_CAMPANHA.md`.
+
+- [Ficha HTML nível 4](fichas/Prilling_Ficha_Arcana_Nivel4.html)
+- [Checkpoint dos Arquivos — histórico](checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json)
+- [Checkpoint vigente CP003](checkpoints/CP003_2026-12-10.json)
+- [Complemento do diário E0006](historico/DIARIO_RECUPERADO_2026-12-10_COMPLEMENTO.md)
