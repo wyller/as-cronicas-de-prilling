@@ -24,7 +24,7 @@
       "xp_ultimo_confirmado": 2825,
       "xp_pendente": "XP anterior pendente e XP da torre não atribuído",
       "espacos": null,
-      "talento": "Tocado pelas Fadas (instrução explícita de salvamento e ficha v1.4; CP002 registrou escolha posterior de Conjurador de Guerra — conflito histórico documentado)",
+      "talento": "Conjurador de Guerra (Mago de Guerra / War Caster), confirmado pelo jogador em 11/12/2026",
       "concentracao": null,
       "armadura_arcana": "ativa durante combate; duração restante não confirmada",
       "reacao": "disponível fora de combate",
@@ -50,21 +50,13 @@
       "espacos_nivel_2_disponiveis": null,
       "talentos": [
         "Resiliente (CON), regra de mesa",
-        "Tocado pelas Fadas"
+        "Conjurador de Guerra (War Caster)"
       ],
-      "magias_talento_sempre_preparadas": [
-        "Comando",
-        "Passo Nebuloso"
-      ],
-      "usos_gratuitos_talento_atual": null,
-      "usos_gratuitos_talento_ultimo_registro_arquivos": {
-        "Comando": 1,
-        "Passo Nebuloso": 1
-      },
+      "magias_talento_sempre_preparadas": [],
+      "usos_gratuitos_talento_atual": {},
+      "usos_gratuitos_talento_ultimo_registro_arquivos": {},
       "magias_preparadas_ultimo_registro_parcial": [
-        "Arrombar",
-        "Passo Nebuloso",
-        "Comando (talento)"
+        "Arrombar"
       ],
       "arrombar": {
         "estado": "transcrita e preparada no lugar de Imagem Espelhada nos Arquivos; conjurada no baú",
@@ -205,7 +197,7 @@
   },
   "pendencias": [
     "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
-    "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento Tocado pelas Fadas preservado; conflito histórico Conjurador de Guerra não resolvido.",
+    "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento resolvido pelo jogador: Conjurador de Guerra; sem Comando ou Passo Nebuloso concedidos por talento.",
     "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens.",
     "E0007 referenciado em CP004 mas ausente no JSONL consultado; trecho até torre, XP, saldo inicial, hora final e recursos anteriores à luta não confirmados.",
     "Inventário: óleo -1, corda usada (origem divergente), grimório roubado entregue; saldo e carga totais pendentes."
@@ -217,7 +209,7 @@
     "Arcanismo vantagem 16/20, remove três cristais de mutação, preserva dois vitais. Homem inconsciente, amarrado, acomodado de lado. Primeiro andar Investigação 11+3=14; segundo 18+3=21; terceiro Percepção 2, Furtividade 13+2=15, Investigação 2+3=5. Torre três andares. Percepção 1 na janela, reforços não avistados.",
     "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova."
   ],
-  "observacao": "CP005 substitui CP004 como pausa vigente; não avançar sem jogador.",
+  "observacao": "CP005 substitui CP004 como pausa vigente; não avançar sem jogador. Correção explícita posterior ao CP005: Mago de Guerra substitui Tocado pelas Fadas; prevalece sobre fichas e checkpoints históricos.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
