@@ -25,3 +25,6 @@ Consultar `manifesto.json` para localizar o checkpoint vigente. CP003 vigente: r
 Antes de narrar, apresentar PV28/37, CA15, espaços 2/4 e 2/3, um rato vivo, dois guardas e Negão atrás. Confirmar com jogador. Não executar ações na pausa.
 
 Ficha original nível 4 recuperada: `fichas/Prilling_Ficha_Arcana_Nivel4.html` (snapshot nos Arquivos, PV37/37). Para recursos de combate prevalece `estado/atual.json` (PV28/37). Tocado pelas Fadas consta da ficha e da instrução explícita de salvamento; não acumular Conjurador de Guerra, nem refazer resultados do combate. Ver pendências e E0006.
+
+## Atualização vigente — 11/12/2026 (CP005)
+CP005 substitui todas as indicações anteriores de pausa. Prilling está nos Arquivos dos Investigadores após resgate na torre, paciente entregue a Mirabel e contratos pagos (140 PO; saque 42 PO). Negão acompanhou o primeiro marinheiro; reencontro não confirmado. Consultar `estado/atual.json`, `checkpoints/CP005_2026-12-11.json` e E0008 em `historico/eventos.jsonl` antes de narrar. Saldo total, XP, PV atuais, espaços e horário final pendentes de reconciliação; não usar valores históricos como atuais. Nenhuma ação adicional executada.
