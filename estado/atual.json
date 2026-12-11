@@ -1,5 +1,5 @@
 {
-  "versao": 8,
+  "versao": 9,
   "data_atualizacao": "2026-12-11",
   "ultimo_evento": "E0008",
   "sessao": null,
@@ -30,7 +30,15 @@
       "reacao": "disponível fora de combate",
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
-      "magias_preparadas": null,
+      "magias_preparadas": [
+        "Escudo",
+        "Mísseis Mágicos",
+        "Área Escorregadia",
+        "Passo Nebuloso",
+        "Invisibilidade",
+        "Armadura Arcana",
+        "Raio Ardente"
+      ],
       "truques_conhecidos": [
         "Raio de Fogo",
         "Toque Chocante",
@@ -99,6 +107,9 @@
         "Arrombar",
         "Invisibilidade",
         "Teia"
+      ],
+      "magias_aprendidas_por_nivel_confirmadas": [
+        "Passo Nebuloso"
       ]
     },
     "Brom": {
@@ -201,7 +212,7 @@
   "cena_atual": {
     "titulo": "Antes da escolta",
     "descricao": "Descanso longo concluído; Invisibilidade e Teia copiadas na noite anterior por 200 PO; saldo anterior confirmado 52 PO + 182 PO - 200 PO = 34 PO. Identificar e Raio Ardente preenchem as duas magias antigas perdidas, sem custo adicional.",
-    "aguardando": "Seleção de magias preparadas e partida"
+    "aguardando": "Partida da caravana"
   },
   "pendencias": [
     "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
