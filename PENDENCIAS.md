@@ -10,3 +10,6 @@ A campanha já começou. Ficha original nível 4 localizada e incorporada, com r
 - Último checkpoint jogado é o Setor de Descarte CP002; os Arquivos são um momento anterior. CP003 apenas reconcilia documentação sem ação adicional.
 - Pesos estimados e auditoria individual não concluída; regras de ferimentos e familiares preservadas. Vínculo duplo não desbloqueado; detalhes somente após missão e nível 5.
 - Repositório público: não salvar segredos do mestre. RAG vetorial não instalado; SRD oficial referenciado por link, não incorporado.
+
+## Atualização vigente — 11/12/2026 (CP005)
+CP005 substitui todas as indicações anteriores de pausa. Prilling está nos Arquivos dos Investigadores após resgate na torre, paciente entregue a Mirabel e contratos pagos (140 PO; saque 42 PO). Negão acompanhou o primeiro marinheiro; reencontro não confirmado. Consultar `estado/atual.json`, `checkpoints/CP005_2026-12-11.json` e E0008 em `historico/eventos.jsonl` antes de narrar. Saldo total, XP, PV atuais, espaços e horário final pendentes de reconciliação; não usar valores históricos como atuais. Nenhuma ação adicional executada.
