@@ -1,20 +1,20 @@
 {
-  "versao": 7,
-  "data_atualizacao": "2026-12-10",
-  "ultimo_evento": "E0007",
+  "versao": 8,
+  "data_atualizacao": "2026-12-11",
+  "ultimo_evento": "E0008",
   "sessao": null,
-  "fase": "pausa_investigacao",
+  "fase": "pausa_pos_missao",
   "data_harptos": null,
-  "hora": "manhã, horário exato não confirmado",
-  "local": "Sambar, Arquivos dos Investigadores, biblioteca, balcão principal",
+  "hora": "horário final não confirmado",
+  "local": "Sambar, Arquivos dos Investigadores",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
     "Prilling": {
       "nivel": 4,
-      "pv": 37,
+      "pv": null,
       "pv_max": 37,
-      "ca": 12,
+      "ca": null,
       "inteligencia": 16,
       "destreza": 14,
       "forca": 8,
@@ -22,15 +22,12 @@
       "ataque_magico": 5,
       "cd": 13,
       "xp_ultimo_confirmado": 2825,
-      "xp_pendente": "E-07 e ratos; não concedido ainda",
-      "espacos": {
-        "1": 4,
-        "2": 3
-      },
+      "xp_pendente": "XP anterior pendente e XP da torre não atribuído",
+      "espacos": null,
       "talento": "Tocado pelas Fadas (instrução explícita de salvamento e ficha v1.4; CP002 registrou escolha posterior de Conjurador de Guerra — conflito histórico documentado)",
       "concentracao": null,
-      "armadura_arcana": "expirada",
-      "reacao": "disponível",
+      "armadura_arcana": "ativa durante combate; duração restante não confirmada",
+      "reacao": "disponível fora de combate",
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
       "magias_preparadas": null,
@@ -48,9 +45,9 @@
       ],
       "ouro_atual": null,
       "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
-      "manipulacao_temporal_atual": 2,
-      "espacos_nivel_1_disponiveis": 4,
-      "espacos_nivel_2_disponiveis": 3,
+      "manipulacao_temporal_atual": 0,
+      "espacos_nivel_1_disponiveis": null,
+      "espacos_nivel_2_disponiveis": null,
       "talentos": [
         "Resiliente (CON), regra de mesa",
         "Tocado pelas Fadas"
@@ -59,10 +56,7 @@
         "Comando",
         "Passo Nebuloso"
       ],
-      "usos_gratuitos_talento_atual": {
-        "Comando": 1,
-        "Passo Nebuloso": 1
-      },
+      "usos_gratuitos_talento_atual": null,
       "usos_gratuitos_talento_ultimo_registro_arquivos": {
         "Comando": 1,
         "Passo Nebuloso": 1
@@ -88,6 +82,23 @@
         "medalhão arcano",
         "chaves do laboratório (8 relatadas)",
         "frascos vazios"
+      ],
+      "ouro_delta_sessao_po": 182,
+      "saque_torre": [
+        "3 cristais de mutação removidos e desativados",
+        "1 caderno do cientista",
+        "6 páginas de registros",
+        "2 frascos azulados não identificados",
+        "4 fragmentos de cristais arcanos",
+        "3 cristais arcanos intactos não identificados",
+        "2 poções de cura",
+        "1 registro de experimentos em prisioneiros",
+        "1 chave de ferro rúnica",
+        "1 segundo grimório não identificado",
+        "2 cristais de mutação intactos",
+        "anotações de pesquisa do terceiro andar",
+        "1 mapa costeiro",
+        "1 instrumento arcano de cobre não identificado"
       ]
     },
     "Brom": {
@@ -151,10 +162,10 @@
       "fonte": "fichas/Kito_Registro_Oficial_v1.1.html"
     },
     "Negao": {
-      "pv": 9,
+      "pv": null,
       "pv_max": 9,
       "ca": 12,
-      "estado": "convocado, junto de Prilling",
+      "estado": "acompanhou primeiro marinheiro e cientista às autoridades; reencontro não confirmado",
       "papel": "familiar celestial",
       "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
     }
@@ -163,9 +174,9 @@
     "Pedreira concluída",
     "Estação da Costa: resgates concluídos, origem dos cristais aberta",
     "Esgotos: operação de resgate concluída; investigação e cura pendentes com Mirabel; Prilling guarda chaves e retornará quando chamado",
-    "Grimório desaparecido: investigação iniciada, recompensa 60 PO",
+    "Grimório desaparecido: concluído, entregue, 60 PO pagas",
     "Escolta: oferta 50 PO, quatro dias ida e volta, parte amanhã",
-    "Pescadores desaparecidos: oferta 80 PO, dois desaparecidos há dois dias"
+    "Pescadores desaparecidos: concluído, 80 PO pagas"
   ],
   "npcs": [
     "Mirabel",
@@ -180,27 +191,33 @@
     "Orven",
     "Oswald",
     "Elias (resgatado, consciente, estável, sob observação dos Investigadores; dois cristais vitais)",
-    "dois guardas atuais"
+    "dois guardas atuais",
+    "Cientista da torre: nocauteado, enviado às autoridades; chegada não confirmada",
+    "Paciente da torre: 1 PV, inconsciente, dois cristais vitais, sob cuidados de Mirabel"
   ],
   "relacoes": [],
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": {
-    "titulo": "O Grimório Desaparecido",
-    "descricao": "Prilling e Negão conversam com dois assistentes (jovem meio-elfa e humano grisalho); Orven aguarda afastado. Ambos relaxaram após Prilling tranquilizá-los.",
-    "aguardando": "Próxima pergunta de Prilling aos assistentes."
+    "titulo": "Retorno da torre",
+    "descricao": "Paciente entregue a Mirabel; grimório roubado entregue; dois contratos pagos.",
+    "aguardando": "Próxima decisão do jogador"
   },
   "pendencias": [
     "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
     "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento Tocado pelas Fadas preservado; conflito histórico Conjurador de Guerra não resolvido.",
-    "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens."
+    "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens.",
+    "E0007 referenciado em CP004 mas ausente no JSONL consultado; trecho até torre, XP, saldo inicial, hora final e recursos anteriores à luta não confirmados.",
+    "Inventário: óleo -1, corda usada (origem divergente), grimório roubado entregue; saldo e carga totais pendentes."
   ],
   "ultima_acoes_confirmadas": [
-    "Descanso longo de 8h nos Arquivos, refeição e alojamento gratuitos.",
-    "Investigação da estante: 2+5=7, sem pista conclusiva. Negão Percepção com vantagem 5 e 2, +5=10, sem cheiro distinto.",
-    "Assistentes afirmam ronda conjunta, fechaduras normais, depois alojamentos; humano nervoso por risco de perder posto; ambos tranquilizados por Prilling."
+    "Âncora de Prata: Percepção 5 na plataforma; Enganação 6 com estalajadeiro. Edrin (nome narrado) saiu ontem de manhã buscando barqueiro; pescadores desapareceram há dois dias; grimório há três noites. Arquivos por volta de 09:55; trecho intermediário até torre não recuperado.",
+    "Torre: cientista do primeiro andar nocauteado; grimório recuperado. Primeiro marinheiro resgatado leva cientista às autoridades, acompanhado de Negão; estimativa de reforço por barco duas horas (uma ida, uma volta). Três homens nocauteados no segundo andar; três marinheiros libertados fogem por terra levando ferido e solicitam reforços.",
+    "Humano possuído desce do terceiro andar, pede ajuda. Cinco cristais: dois vitais e três de mutação. Arcanismo vantagem 12/16 confirma precedente D09. Iniciativa 17+5=22 contra 12 narrado. R1 óleo 8/16+2=18, recuo 9m; R2 Fire Bolt 17+5, dano 8+5=13; R3 19+5, dano 1+5=6; R4 19+5, dano 8+5=13, acumulado 32. R5 Furtividade 7 rerrolado 16+2=18; R6 espera; R7 distração pedra Enganação 19; R8 aproximação 2 rerrolado 17+2=19; R9 adaga vantagem 7/18+4=22, dano 4+2=6, acumulado 38; nocaute a 1 PV. Dois usos de Distorção Cronal gastos. Distâncias narradas tiveram correções; combate encerrado, não reabrir.",
+    "Arcanismo vantagem 16/20, remove três cristais de mutação, preserva dois vitais. Homem inconsciente, amarrado, acomodado de lado. Primeiro andar Investigação 11+3=14; segundo 18+3=21; terceiro Percepção 2, Furtividade 13+2=15, Investigação 2+3=5. Torre três andares. Percepção 1 na janela, reforços não avistados.",
+    "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova."
   ],
-  "observacao": "CP004 substitui pausa anterior; nenhuma ação após encerramento.",
+  "observacao": "CP005 substitui CP004 como pausa vigente; não avançar sem jogador.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
@@ -213,6 +230,6 @@
     "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
   },
   "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
-  "checkpoint_vigente": "checkpoints/CP004_2026-12-10.json",
+  "checkpoint_vigente": "checkpoints/CP005_2026-12-11.json",
   "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json"
 }
