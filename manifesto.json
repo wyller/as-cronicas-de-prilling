@@ -1,13 +1,13 @@
 {
   "base": "As Crônicas de Prilling",
-  "version": "1.6",
-  "updated": "2026-12-10",
+  "version": "1.7",
+  "updated": "2026-12-11",
   "repo": "https://github.com/wyller/as-cronicas-de-prilling",
   "rulebook": "regras.md",
   "resume": "RECUPERAR_CAMPANHA.md",
   "state": "estado/atual.json",
   "events": "historico/eventos.jsonl",
-  "latest_checkpoint": "checkpoints/CP003_2026-12-10.json",
+  "latest_checkpoint": "checkpoints/CP005_2026-12-11.json",
   "game_started": true,
   "vector_rag_installed": false,
   "sheets": [
@@ -58,7 +58,7 @@
     "versioned official sheet",
     "assistant memory"
   ],
-  "checkpoint_status": "CP003 documental: mesma pausa de CP002, Setor de Descarte, rodada 2, guarda 1",
+  "checkpoint_status": "CP005: Arquivos, após retorno da torre, contratos pagos",
   "current_character": "consulta/Prilling_nivel4_estado.md",
   "current_character_html": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
   "rules_reference": "referencias/DND_2024.md",
