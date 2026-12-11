@@ -1,12 +1,12 @@
 {
-  "versao": 9,
+  "versao": 10,
   "data_atualizacao": "2026-12-11",
-  "ultimo_evento": "E0008",
+  "ultimo_evento": "E0009",
   "sessao": null,
-  "fase": "pre_partida",
+  "fase": "escolta_em_andamento",
   "data_harptos": null,
-  "hora": "horário final não confirmado",
-  "local": "Sambar, ponto de partida da caravana",
+  "hora": "manhã, poucos minutos após partida",
+  "local": "Estrada saindo de Sambar, caravana",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
@@ -23,10 +23,13 @@
       "cd": 13,
       "xp_ultimo_confirmado": 2825,
       "xp_pendente": "XP anterior pendente e XP da torre não atribuído",
-      "espacos": null,
+      "espacos": {
+        "nivel1": 4,
+        "nivel2": 3
+      },
       "talento": "Conjurador de Guerra (Mago de Guerra / War Caster), confirmado pelo jogador em 11/12/2026",
       "concentracao": null,
-      "armadura_arcana": "ativa durante combate; duração restante não confirmada",
+      "armadura_arcana": "preparada; conjuração nesta manhã não registrada",
       "reacao": "disponível fora de combate",
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
@@ -184,10 +187,13 @@
   "missoes": [
     "Pedreira concluída",
     "Estação da Costa: resgates concluídos, origem dos cristais aberta",
-    "Esgotos: operação de resgate concluída; investigação e cura pendentes com Mirabel; Prilling guarda chaves e retornará quando chamado",
     "Grimório desaparecido: concluído, entregue, 60 PO pagas",
-    "Escolta: oferta 50 PO, quatro dias ida e volta, parte amanhã",
-    "Pescadores desaparecidos: concluído, 80 PO pagas"
+    "Pescadores desaparecidos: concluído, 80 PO pagas",
+    "Escolta aceita e iniciada: 50 PO, quatro dias ida e volta, alimentação, água e transporte fornecidos",
+    "Inventor desaparecido: aceito, 70 PO, visto na estrada da caravana",
+    "Minas: aceito, 90 PO",
+    "Carga roubada: aceito, 45 PO, três caixas de ferramentas e componentes do porto",
+    "Esgotos: Mirabel recebeu oito chaves, documentos e segundo grimório; investigará D09 durante a ausência"
   ],
   "npcs": [
     "Mirabel",
@@ -210,12 +216,12 @@
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": {
-    "titulo": "Antes da escolta",
-    "descricao": "Descanso longo concluído; Invisibilidade e Teia copiadas na noite anterior por 200 PO; saldo anterior confirmado 52 PO + 182 PO - 200 PO = 34 PO. Identificar e Raio Ardente preenchem as duas magias antigas perdidas, sem custo adicional.",
-    "aguardando": "Partida da caravana"
+    "titulo": "Partida da caravana",
+    "descricao": "Caravana partiu; responsável pela segurança aproxima-se montado e pergunta como organizar a segurança durante a viagem.",
+    "aguardando": "Resposta de Prilling ao responsável pela segurança; nenhuma orientação dada."
   },
   "pendencias": [
-    "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
+    "Saldo confirmado 34 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; data ficcional exata desconhecida.",
     "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento resolvido pelo jogador: Conjurador de Guerra; sem Comando ou Passo Nebuloso concedidos por talento.",
     "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens.",
     "E0007 referenciado em CP004 mas ausente no JSONL consultado; trecho até torre, XP, saldo inicial, hora final e recursos anteriores à luta não confirmados.",
@@ -229,7 +235,7 @@
     "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova.",
     "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos."
   ],
-  "observacao": "Atualização posterior ao CP005; prevalece sobre checkpoint histórico. XP pendente; caravana não partiu.",
+  "observacao": "E0009 prevalece sobre CP005 histórico; campanha pausada após partida.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
