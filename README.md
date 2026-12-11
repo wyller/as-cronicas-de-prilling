@@ -24,3 +24,6 @@ Checkpoint vigente CP003 (reconciliação documental de CP002), nível 4, rodada
 - [Checkpoint dos Arquivos — histórico](checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json)
 - [Checkpoint vigente CP003](checkpoints/CP003_2026-12-10.json)
 - [Complemento do diário E0006](historico/DIARIO_RECUPERADO_2026-12-10_COMPLEMENTO.md)
+
+## Atualização vigente — 11/12/2026 (CP005)
+CP005 substitui todas as indicações anteriores de pausa. Prilling está nos Arquivos dos Investigadores após resgate na torre, paciente entregue a Mirabel e contratos pagos (140 PO; saque 42 PO). Negão acompanhou o primeiro marinheiro; reencontro não confirmado. Consultar `estado/atual.json`, `checkpoints/CP005_2026-12-11.json` e E0008 em `historico/eventos.jsonl` antes de narrar. Saldo total, XP, PV atuais, espaços e horário final pendentes de reconciliação; não usar valores históricos como atuais. Nenhuma ação adicional executada.
