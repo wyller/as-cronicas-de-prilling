@@ -3,16 +3,16 @@
   "data_atualizacao": "2026-12-11",
   "ultimo_evento": "E0008",
   "sessao": null,
-  "fase": "pausa_pos_missao",
+  "fase": "pre_partida",
   "data_harptos": null,
   "hora": "horário final não confirmado",
-  "local": "Sambar, Arquivos dos Investigadores",
+  "local": "Sambar, ponto de partida da caravana",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
     "Prilling": {
       "nivel": 4,
-      "pv": null,
+      "pv": 37,
       "pv_max": 37,
       "ca": null,
       "inteligencia": 16,
@@ -43,11 +43,11 @@
         "Área Escorregadia",
         "Nuvem de Adagas"
       ],
-      "ouro_atual": null,
+      "ouro_atual": 34,
       "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
-      "manipulacao_temporal_atual": 0,
-      "espacos_nivel_1_disponiveis": null,
-      "espacos_nivel_2_disponiveis": null,
+      "manipulacao_temporal_atual": 2,
+      "espacos_nivel_1_disponiveis": 4,
+      "espacos_nivel_2_disponiveis": 3,
       "talentos": [
         "Resiliente (CON), regra de mesa",
         "Conjurador de Guerra (War Caster)"
@@ -66,14 +66,13 @@
       "ficha_original_nivel4": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
       "ficha_snapshot": "Arquivos; PV37/37 e espaços completos históricos, não valores atuais",
       "pv_ultimo_registro_arquivos": 37,
-      "ouro_provisorio_po": 2,
+      "ouro_provisorio_po": 34,
       "inventario_novo": [
         "Bolsa de Contenção",
         "adaga comum",
-        "pergaminhos Invisibilidade, Teia, Contramágica",
         "medalhão arcano",
-        "chaves do laboratório (8 relatadas)",
-        "frascos vazios"
+        "frascos vazios",
+        "Pergaminho de Contramágica"
       ],
       "ouro_delta_sessao_po": 182,
       "saque_torre": [
@@ -91,6 +90,15 @@
         "anotações de pesquisa do terceiro andar",
         "1 mapa costeiro",
         "1 instrumento arcano de cobre não identificado"
+      ],
+      "magias_antigas_reconciliadas": [
+        "Identificar",
+        "Raio Ardente"
+      ],
+      "magias_transcritas": [
+        "Arrombar",
+        "Invisibilidade",
+        "Teia"
       ]
     },
     "Brom": {
@@ -191,9 +199,9 @@
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": {
-    "titulo": "Retorno da torre",
-    "descricao": "Paciente entregue a Mirabel; grimório roubado entregue; dois contratos pagos.",
-    "aguardando": "Próxima decisão do jogador"
+    "titulo": "Antes da escolta",
+    "descricao": "Descanso longo concluído; Invisibilidade e Teia copiadas na noite anterior por 200 PO; saldo anterior confirmado 52 PO + 182 PO - 200 PO = 34 PO. Identificar e Raio Ardente preenchem as duas magias antigas perdidas, sem custo adicional.",
+    "aguardando": "Seleção de magias preparadas e partida"
   },
   "pendencias": [
     "Saldo anterior incerto (120 ou 170 PO antes da missão); saldo provisório 2 PO após compra, alternativa 52 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; magias preparadas completas desconhecidas; data ficcional exata desconhecida.",
@@ -207,9 +215,10 @@
     "Torre: cientista do primeiro andar nocauteado; grimório recuperado. Primeiro marinheiro resgatado leva cientista às autoridades, acompanhado de Negão; estimativa de reforço por barco duas horas (uma ida, uma volta). Três homens nocauteados no segundo andar; três marinheiros libertados fogem por terra levando ferido e solicitam reforços.",
     "Humano possuído desce do terceiro andar, pede ajuda. Cinco cristais: dois vitais e três de mutação. Arcanismo vantagem 12/16 confirma precedente D09. Iniciativa 17+5=22 contra 12 narrado. R1 óleo 8/16+2=18, recuo 9m; R2 Fire Bolt 17+5, dano 8+5=13; R3 19+5, dano 1+5=6; R4 19+5, dano 8+5=13, acumulado 32. R5 Furtividade 7 rerrolado 16+2=18; R6 espera; R7 distração pedra Enganação 19; R8 aproximação 2 rerrolado 17+2=19; R9 adaga vantagem 7/18+4=22, dano 4+2=6, acumulado 38; nocaute a 1 PV. Dois usos de Distorção Cronal gastos. Distâncias narradas tiveram correções; combate encerrado, não reabrir.",
     "Arcanismo vantagem 16/20, remove três cristais de mutação, preserva dois vitais. Homem inconsciente, amarrado, acomodado de lado. Primeiro andar Investigação 11+3=14; segundo 18+3=21; terceiro Percepção 2, Furtividade 13+2=15, Investigação 2+3=5. Torre três andares. Percepção 1 na janela, reforços não avistados.",
-    "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova."
+    "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova.",
+    "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos."
   ],
-  "observacao": "CP005 substitui CP004 como pausa vigente; não avançar sem jogador. Correção explícita posterior ao CP005: Mago de Guerra substitui Tocado pelas Fadas; prevalece sobre fichas e checkpoints históricos.",
+  "observacao": "Atualização posterior ao CP005; prevalece sobre checkpoint histórico. XP pendente; caravana não partiu.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
