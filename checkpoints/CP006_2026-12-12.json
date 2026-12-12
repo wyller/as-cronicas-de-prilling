@@ -1,0 +1,291 @@
+{
+  "estado": {
+    "versao": 12,
+    "data_atualizacao": "2026-12-12",
+    "ultimo_evento": "E0010",
+    "sessao": null,
+    "fase": "cidade_guarnicao",
+    "data_harptos": null,
+    "hora": "terceiro dia, após chegada e ritual; hora exata não confirmada",
+    "local": "Sala reservada da guarnição da cidade de destino",
+    "grupo_formado": false,
+    "prilling_vivo": true,
+    "personagens": {
+      "Prilling": {
+        "nivel": 5,
+        "pv": 45,
+        "pv_max": 45,
+        "ca": 12,
+        "inteligencia": 16,
+        "destreza": 14,
+        "forca": 8,
+        "proficiencia": 3,
+        "ataque_magico": 6,
+        "cd": 14,
+        "xp_ultimo_confirmado": 7825,
+        "xp_pendente": "Base 6625 sujeita à auditoria histórica anterior; crédito E0010 de 1200 XP.",
+        "espacos": {
+          "nivel1": 2,
+          "nivel2": 0,
+          "nivel3": 0
+        },
+        "talento": "Conjurador de Guerra (Mago de Guerra / War Caster), confirmado pelo jogador em 11/12/2026",
+        "concentracao": null,
+        "armadura_arcana": "duração restante não confirmada; CA 15 se ativa",
+        "reacao": "disponível fora de combate",
+        "iniciativa_calculada": 5,
+        "iniciativa_combate_preservada": 3,
+        "magias_preparadas": [
+          "Armadura Arcana",
+          "Mísseis Mágicos",
+          "Escudo",
+          "Passo Nebuloso",
+          "Velocidade",
+          "Bola de Fogo",
+          "Invisibilidade",
+          "Raio Ardente"
+        ],
+        "truques_conhecidos": [
+          "Raio de Fogo",
+          "Toque Chocante",
+          "Mão Mágica",
+          "Consertar",
+          "Prestidigitação",
+          "Luzes Dançantes"
+        ],
+        "magias_escolhidas_nivel4": [
+          "Área Escorregadia",
+          "Nuvem de Adagas"
+        ],
+        "ouro_atual": 34,
+        "ouro_ultimo_historico": "153 PO 1 PP 2 PC antes da conclusão da primeira incursão",
+        "manipulacao_temporal_atual": 2,
+        "espacos_nivel_1_disponiveis": 2,
+        "espacos_nivel_2_disponiveis": 0,
+        "talentos": [
+          "Resiliente (CON), regra de mesa",
+          "Conjurador de Guerra (War Caster)"
+        ],
+        "magias_talento_sempre_preparadas": [],
+        "usos_gratuitos_talento_atual": {},
+        "usos_gratuitos_talento_ultimo_registro_arquivos": {},
+        "magias_preparadas_ultimo_registro_parcial": [
+          "Arrombar"
+        ],
+        "arrombar": {
+          "estado": "transcrita e preparada no lugar de Imagem Espelhada nos Arquivos; conjurada no baú",
+          "custo_po": 100,
+          "cd_transcricao_narrada": 12
+        },
+        "ficha_original_nivel4": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
+        "ficha_snapshot": "Arquivos; PV37/37 e espaços completos históricos, não valores atuais",
+        "pv_ultimo_registro_arquivos": 37,
+        "ouro_provisorio_po": 34,
+        "inventario_novo": [
+          "Bolsa de Contenção",
+          "adaga comum",
+          "medalhão arcano",
+          "frascos vazios",
+          "Pergaminho de Contramágica",
+          "Grimório de Silas",
+          "Pergaminho de Localizar Objeto",
+          "Pergaminho de Dissipar Magia",
+          "Ritual de Renovação do Selo Arcano copiado"
+        ],
+        "ouro_delta_sessao_po": 182,
+        "saque_torre": [
+          "3 cristais de mutação removidos e desativados",
+          "1 caderno do cientista",
+          "6 páginas de registros",
+          "2 frascos azulados não identificados",
+          "4 fragmentos de cristais arcanos",
+          "3 cristais arcanos intactos não identificados",
+          "2 poções de cura",
+          "1 registro de experimentos em prisioneiros",
+          "1 chave de ferro rúnica",
+          "1 segundo grimório não identificado",
+          "2 cristais de mutação intactos",
+          "anotações de pesquisa do terceiro andar",
+          "1 mapa costeiro",
+          "1 instrumento arcano de cobre não identificado"
+        ],
+        "magias_antigas_reconciliadas": [
+          "Identificar",
+          "Raio Ardente"
+        ],
+        "magias_transcritas": [
+          "Arrombar",
+          "Invisibilidade",
+          "Teia"
+        ],
+        "magias_aprendidas_por_nivel_confirmadas": [
+          "Passo Nebuloso"
+        ],
+        "constituicao": 18,
+        "espacos_nivel_3_disponiveis": 0,
+        "magias_escolhidas_nivel5": [
+          "Velocidade",
+          "Bola de Fogo"
+        ],
+        "magias_preparadas_status": "Confirmadas pelo jogador",
+        "concentracao_bonus": 7,
+        "concentracao_vantagem": true
+      },
+      "Brom": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 14,
+        "pv_max": 14,
+        "ca": 19,
+        "ouro_em_pc": 3490,
+        "exaustao": 0,
+        "condicoes": [],
+        "second_wind": 2,
+        "stonecunning": 2,
+        "racoes": 10,
+        "inventario_fonte": "fichas/Brom_Ironshield_Ficha_Tematica_v1.5.html",
+        "agua_volume": 4,
+        "agua_unidade": "pintas",
+        "cantis": 1,
+        "kit_curandeiro_usos": 10
+      },
+      "Seraphina": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 10,
+        "pv_max": 10,
+        "ca": 18,
+        "ouro_em_pc": 1500,
+        "espacos_nivel_1_disponiveis": 2,
+        "exaustao": 0,
+        "condicoes": [],
+        "cure_wounds_gratuito": 1,
+        "racoes": 7,
+        "inventario_fonte": "fichas/Seraphina_Moonveil_Ficha_Tematica_v1.5.html",
+        "agua_volume": 0,
+        "agua_unidade": "pintas",
+        "cantis": 0,
+        "oleo": 0
+      },
+      "Kael": {
+        "nivel": 1,
+        "xp": 0,
+        "pv": 10,
+        "pv_max": 10,
+        "ca": 14,
+        "ouro_em_pc": 2400,
+        "exaustao": 0,
+        "condicoes": [],
+        "racoes": 5,
+        "inventario_fonte": "fichas/Kael_Shadowstep_Ficha_Tematica_v1.5.html",
+        "agua_volume": 4,
+        "agua_unidade": "pintas",
+        "cantis": 1,
+        "esclarecimento_equipamento": "lanterna com capuz em vez de lamparina"
+      },
+      "Kito": {
+        "pv": null,
+        "pv_max": 3,
+        "ca": 11,
+        "estado": "nao_convocada",
+        "papel": "familiar celestial",
+        "fonte": "fichas/Kito_Registro_Oficial_v1.1.html"
+      },
+      "Negao": {
+        "pv": null,
+        "pv_max": 9,
+        "ca": 12,
+        "estado": "ativo, acompanha Prilling",
+        "papel": "familiar celestial",
+        "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
+      }
+    },
+    "missoes": [
+      "Pedreira concluída",
+      "Estação da Costa: resgates concluídos, origem dos cristais aberta",
+      "Grimório desaparecido: concluído, entregue, 60 PO pagas",
+      "Pescadores desaparecidos: concluído, 80 PO pagas",
+      "Escolta aceita e iniciada: 50 PO, quatro dias ida e volta, alimentação, água e transporte fornecidos",
+      "Inventor desaparecido: aceito, 70 PO, visto na estrada da caravana",
+      "Minas: aceito, 90 PO",
+      "Carga roubada: aceito, 45 PO, três caixas de ferramentas e componentes do porto",
+      "Esgotos: Mirabel recebeu oito chaves, documentos e segundo grimório; investigará D09 durante a ausência",
+      "Carga roubada recuperada e entregue à guarda; 45 PO pendentes em Sambar",
+      "Escolta de retorno opcional 30 PO, se carga ainda disponível",
+      "Conspiração temporal: Varen, Selene, torre astronômica; lua cheia em cerca de nove dias; guarda alertada e vigilância solicitada",
+      "Escolta chegou ao destino; pagamento 50 PO ainda não recebido",
+      "Investigar Aldren, moinho, torre de vigia e Ordem da Vigília"
+    ],
+    "npcs": [
+      "Mirabel",
+      "Eldrin",
+      "Tobin",
+      "Lina",
+      "Garrik",
+      "Helena",
+      "Darius (morto)",
+      "Edmund",
+      "Alaric (isolado)",
+      "Orven",
+      "Oswald",
+      "Elias (resgatado, consciente, estável, sob observação dos Investigadores; dois cristais vitais)",
+      "dois guardas atuais",
+      "Cientista da torre: nocauteado, enviado às autoridades; chegada não confirmada",
+      "Paciente da torre: 1 PV, inconsciente, dois cristais vitais, sob cuidados de Mirabel"
+    ],
+    "relacoes": [],
+    "efeitos": [],
+    "iniciativa": null,
+    "cena_atual": {
+      "titulo": "Selo renovado",
+      "descricao": "Caixa fechada sobre mesa, contenção renovada por sete dias; Negão ao lado, guarda na porta; dez prisioneiros entregues à guarda.",
+      "aguardando": "Decisão do jogador; não avançar."
+    },
+    "pendencias": [
+      "Saldo confirmado 34 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; data ficcional exata desconhecida.",
+      "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento resolvido pelo jogador: Conjurador de Guerra; sem Comando ou Passo Nebuloso concedidos por talento.",
+      "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens.",
+      "E0007 referenciado em CP004 mas ausente no JSONL consultado; trecho até torre, XP, saldo inicial, hora final e recursos anteriores à luta não confirmados.",
+      "Inventário: óleo -1, corda usada (origem divergente), grimório roubado entregue; saldo e carga totais pendentes.",
+      "Saque não dividido: 18 PO, 24 PP, besta leve, 16 virotes, duas espadas curtas, adaga, três armaduras de couro, poção de cura.",
+      "Evidências sob custódia: caderno, mapa, chave de prata, cristal violeta, carta, registros e mecanismo; seis suspeitos entregues ou destinados à guarda.",
+      "XP adjudicado: 900+200+600+250+500+300+300+750=3800; base 2825; verificar duplicidade histórica antes de novo crédito.",
+      "Espólios da pedreira 205 PO e 35 PP mais equipamento, divisão não definida; três cargas do kit e três óleos usados nesta sessão; saldo inicial de consumíveis não confirmado. Detalhes em sessoes/2026-12-12-checkpoint.md."
+    ],
+    "ultima_acoes_confirmadas": [
+      "Âncora de Prata: Percepção 5 na plataforma; Enganação 6 com estalajadeiro. Edrin (nome narrado) saiu ontem de manhã buscando barqueiro; pescadores desapareceram há dois dias; grimório há três noites. Arquivos por volta de 09:55; trecho intermediário até torre não recuperado.",
+      "Torre: cientista do primeiro andar nocauteado; grimório recuperado. Primeiro marinheiro resgatado leva cientista às autoridades, acompanhado de Negão; estimativa de reforço por barco duas horas (uma ida, uma volta). Três homens nocauteados no segundo andar; três marinheiros libertados fogem por terra levando ferido e solicitam reforços.",
+      "Humano possuído desce do terceiro andar, pede ajuda. Cinco cristais: dois vitais e três de mutação. Arcanismo vantagem 12/16 confirma precedente D09. Iniciativa 17+5=22 contra 12 narrado. R1 óleo 8/16+2=18, recuo 9m; R2 Fire Bolt 17+5, dano 8+5=13; R3 19+5, dano 1+5=6; R4 19+5, dano 8+5=13, acumulado 32. R5 Furtividade 7 rerrolado 16+2=18; R6 espera; R7 distração pedra Enganação 19; R8 aproximação 2 rerrolado 17+2=19; R9 adaga vantagem 7/18+4=22, dano 4+2=6, acumulado 38; nocaute a 1 PV. Dois usos de Distorção Cronal gastos. Distâncias narradas tiveram correções; combate encerrado, não reabrir.",
+      "Arcanismo vantagem 16/20, remove três cristais de mutação, preserva dois vitais. Homem inconsciente, amarrado, acomodado de lado. Primeiro andar Investigação 11+3=14; segundo 18+3=21; terceiro Percepção 2, Furtividade 13+2=15, Investigação 2+3=5. Torre três andares. Percepção 1 na janela, reforços não avistados.",
+      "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova.",
+      "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos."
+    ],
+    "observacao": "Estado de sessão 12/12; ficha nível 5 prevalece para progressão; não usar snapshots antigos como estado atual.",
+    "mundo_inicial": {
+      "ano_DR": 1496,
+      "mes": "Mirtul",
+      "dia": 12,
+      "hora": "08:00",
+      "estacao": "primavera",
+      "local": "Lantan, cais mercante de Sambar",
+      "clima": "Nublado, brisa marítima, 22 °C",
+      "status": "aprovado; nenhuma cena iniciada",
+      "nota": "Data, clima e cais são escolhas de campanha, não acontecimentos ou condições canônicas verificadas."
+    },
+    "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
+    "checkpoint_vigente": "checkpoints/CP006_2026-12-12.json",
+    "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json"
+  },
+  "xp": {
+    "base": 6625,
+    "primeira_emboscada": 150,
+    "pedreira": 450,
+    "investigacao_e_prisao": 250,
+    "escolta_e_protecao": 150,
+    "ritual": 200,
+    "total_ganho": 1200,
+    "total": 7825,
+    "criterio": "Adjudicação narrativa do mestre por desafios, incluindo resolução não letal e contribuição compartilhada; ND dos NPCs não registrados, não é cálculo oficial por ND. Sem duplicar XP por captura."
+  },
+  "diario": "sessoes/2026-12-12-checkpoint.md"
+}
