@@ -1,35 +1,36 @@
 {
-  "versao": 10,
-  "data_atualizacao": "2026-12-11",
+  "versao": 11,
+  "data_atualizacao": "2026-12-12",
   "ultimo_evento": "E0009",
   "sessao": null,
   "fase": "escolta_em_andamento",
   "data_harptos": null,
-  "hora": "manhã, poucos minutos após partida",
-  "local": "Estrada saindo de Sambar, caravana",
+  "hora": "04:00, terceiro dia de viagem",
+  "local": "Acampamento próximo ao riacho, estrada para destino da caravana",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
     "Prilling": {
-      "nivel": 4,
-      "pv": 37,
-      "pv_max": 37,
-      "ca": null,
+      "nivel": 5,
+      "pv": 45,
+      "pv_max": 45,
+      "ca": 12,
       "inteligencia": 16,
       "destreza": 14,
       "forca": 8,
-      "proficiencia": 2,
-      "ataque_magico": 5,
-      "cd": 13,
-      "xp_ultimo_confirmado": 2825,
-      "xp_pendente": "XP anterior pendente e XP da torre não atribuído",
+      "proficiencia": 3,
+      "ataque_magico": 6,
+      "cd": 14,
+      "xp_ultimo_confirmado": 6625,
+      "xp_pendente": "Auditoria de duplicidade dos eventos anteriores ainda pendente; total 6625 adjudicado na sessão.",
       "espacos": {
         "nivel1": 4,
-        "nivel2": 3
+        "nivel2": 3,
+        "nivel3": 2
       },
       "talento": "Conjurador de Guerra (Mago de Guerra / War Caster), confirmado pelo jogador em 11/12/2026",
       "concentracao": null,
-      "armadura_arcana": "preparada; conjuração nesta manhã não registrada",
+      "armadura_arcana": "inativa",
       "reacao": "disponível fora de combate",
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
@@ -113,7 +114,16 @@
       ],
       "magias_aprendidas_por_nivel_confirmadas": [
         "Passo Nebuloso"
-      ]
+      ],
+      "constituicao": 18,
+      "espacos_nivel_3_disponiveis": 2,
+      "magias_escolhidas_nivel5": [
+        "Velocidade",
+        "Bola de Fogo"
+      ],
+      "magias_preparadas_status": "Seleção de oito pendente; Velocidade e Bola de Fogo escolhidas para grimório",
+      "concentracao_bonus": 7,
+      "concentracao_vantagem": true
     },
     "Brom": {
       "nivel": 1,
@@ -179,7 +189,7 @@
       "pv": null,
       "pv_max": 9,
       "ca": 12,
-      "estado": "acompanhou primeiro marinheiro e cientista às autoridades; reencontro não confirmado",
+      "estado": "ativo, acompanha Prilling",
       "papel": "familiar celestial",
       "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
     }
@@ -193,7 +203,10 @@
     "Inventor desaparecido: aceito, 70 PO, visto na estrada da caravana",
     "Minas: aceito, 90 PO",
     "Carga roubada: aceito, 45 PO, três caixas de ferramentas e componentes do porto",
-    "Esgotos: Mirabel recebeu oito chaves, documentos e segundo grimório; investigará D09 durante a ausência"
+    "Esgotos: Mirabel recebeu oito chaves, documentos e segundo grimório; investigará D09 durante a ausência",
+    "Carga roubada recuperada e entregue à guarda; 45 PO pendentes em Sambar",
+    "Escolta de retorno opcional 30 PO, se carga ainda disponível",
+    "Conspiração temporal: Varen, Selene, torre astronômica; lua cheia em cerca de nove dias; guarda alertada e vigilância solicitada"
   ],
   "npcs": [
     "Mirabel",
@@ -216,16 +229,19 @@
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": {
-    "titulo": "Partida da caravana",
-    "descricao": "Caravana partiu; responsável pela segurança aproxima-se montado e pergunta como organizar a segurança durante a viagem.",
-    "aguardando": "Resposta de Prilling ao responsável pela segurança; nenhuma orientação dada."
+    "titulo": "Evolução ao nível 5",
+    "descricao": "Descanso longo concluído; Marcus e Samuel acolhidos, Samuel ferido estável. Marcus relatou três mascarados na ponte de pedra. Pausa para preparar magias.",
+    "aguardando": "Escolher oito magias preparadas; investigar ponte."
   },
   "pendencias": [
     "Saldo confirmado 34 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; data ficcional exata desconhecida.",
     "Constituição 18 na ficha GitHub, jogador mencionou 14 em fala ambígua; confirmar antes de alterar. Talento resolvido pelo jogador: Conjurador de Guerra; sem Comando ou Passo Nebuloso concedidos por talento.",
     "Confirmar regras no SRD 5.2.1 e fontes complementares; conferir ficha antes de rolagens; não inventar saldos ou itens.",
     "E0007 referenciado em CP004 mas ausente no JSONL consultado; trecho até torre, XP, saldo inicial, hora final e recursos anteriores à luta não confirmados.",
-    "Inventário: óleo -1, corda usada (origem divergente), grimório roubado entregue; saldo e carga totais pendentes."
+    "Inventário: óleo -1, corda usada (origem divergente), grimório roubado entregue; saldo e carga totais pendentes.",
+    "Saque não dividido: 18 PO, 24 PP, besta leve, 16 virotes, duas espadas curtas, adaga, três armaduras de couro, poção de cura.",
+    "Evidências sob custódia: caderno, mapa, chave de prata, cristal violeta, carta, registros e mecanismo; seis suspeitos entregues ou destinados à guarda.",
+    "XP adjudicado: 900+200+600+250+500+300+300+750=3800; base 2825; verificar duplicidade histórica antes de novo crédito."
   ],
   "ultima_acoes_confirmadas": [
     "Âncora de Prata: Percepção 5 na plataforma; Enganação 6 com estalajadeiro. Edrin (nome narrado) saiu ontem de manhã buscando barqueiro; pescadores desapareceram há dois dias; grimório há três noites. Arquivos por volta de 09:55; trecho intermediário até torre não recuperado.",
@@ -235,7 +251,7 @@
     "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova.",
     "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos."
   ],
-  "observacao": "E0009 prevalece sobre CP005 histórico; campanha pausada após partida.",
+  "observacao": "Estado de sessão 12/12; ficha nível 5 prevalece para progressão; não usar snapshots antigos como estado atual.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
