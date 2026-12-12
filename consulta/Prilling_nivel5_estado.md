@@ -10,7 +10,7 @@ XP 6625 adjudicado nesta sessão; auditoria histórica de duplicidade pendente. 
 - Conjurador de Guerra (War Caster). Não possui Tocado pelas Fadas. Nenhuma magia gratuita ou sempre preparada por talento.
 Concentração: +7 com vantagem. Manipulação Temporal: 2 usos disponíveis.
 ## Magia
-Espaços disponíveis após descanso: 4/3/2. Oito magias preparadas; seleção ainda pendente.
+Espaços disponíveis após descanso: 4/3/2. Oito magias preparadas: Armadura Arcana, Mísseis Mágicos, Escudo, Passo Nebuloso, Velocidade, Bola de Fogo, Invisibilidade, Raio Ardente.
 Novas magias do grimório: Velocidade e Bola de Fogo.
 Truques registrados: Raio de Fogo (2d10), Toque Chocante (2d8), Mão Mágica, Consertar, Prestidigitação, Luzes Dançantes.
 Grimório recuperado: Armadura Arcana, Escudo, Mísseis Mágicos, Sono, Mãos Flamejantes, Detectar Magia, Encontrar Familiar, Identificação, Área Escorregadia, Passo Nebuloso, Imagem Espelhada, Nuvem de Adagas, Arrombar, Invisibilidade, Teia, Raio Ardente, Velocidade, Bola de Fogo. Não confundir pergaminho de Contramágica com magia aprendida.
