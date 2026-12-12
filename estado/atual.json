@@ -35,12 +35,13 @@
       "iniciativa_calculada": 5,
       "iniciativa_combate_preservada": 3,
       "magias_preparadas": [
-        "Escudo",
-        "Mísseis Mágicos",
-        "Área Escorregadia",
-        "Passo Nebuloso",
-        "Invisibilidade",
         "Armadura Arcana",
+        "Mísseis Mágicos",
+        "Escudo",
+        "Passo Nebuloso",
+        "Velocidade",
+        "Bola de Fogo",
+        "Invisibilidade",
         "Raio Ardente"
       ],
       "truques_conhecidos": [
@@ -121,7 +122,7 @@
         "Velocidade",
         "Bola de Fogo"
       ],
-      "magias_preparadas_status": "Seleção de oito pendente; Velocidade e Bola de Fogo escolhidas para grimório",
+      "magias_preparadas_status": "Confirmadas pelo jogador",
       "concentracao_bonus": 7,
       "concentracao_vantagem": true
     },
@@ -231,7 +232,7 @@
   "cena_atual": {
     "titulo": "Evolução ao nível 5",
     "descricao": "Descanso longo concluído; Marcus e Samuel acolhidos, Samuel ferido estável. Marcus relatou três mascarados na ponte de pedra. Pausa para preparar magias.",
-    "aguardando": "Escolher oito magias preparadas; investigar ponte."
+    "aguardando": "Retomar conversa com Marcus; investigar ponte se jogador desejar."
   },
   "pendencias": [
     "Saldo confirmado 34 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; data ficcional exata desconhecida.",
