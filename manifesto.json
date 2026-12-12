@@ -1,7 +1,7 @@
 {
   "base": "As Crônicas de Prilling",
-  "version": "1.7",
-  "updated": "2026-12-11",
+  "version": "1.8",
+  "updated": "2026-12-12",
   "repo": "https://github.com/wyller/as-cronicas-de-prilling",
   "rulebook": "regras.md",
   "resume": "RECUPERAR_CAMPANHA.md",
@@ -48,6 +48,11 @@
       "sha256": "b3ad0c89d2502f0e8536354a4cd2cce8b8f4e7d14ef7735913f681eef80866a4",
       "status": "HTML original v1.4 recuperada integralmente; snapshot histórico nos Arquivos; para recursos dinâmicos ler estado/atual.json",
       "git_blob": "71dd2e23131bfb5328d663920f566539b4123f14"
+    },
+    {
+      "name": "Prilling nível 5",
+      "file": "consulta/Prilling_nivel5_estado.md",
+      "status": "Ficha oficial vigente; preparação e auditoria XP pendentes"
     }
   ],
   "precedence": [
@@ -59,8 +64,8 @@
     "assistant memory"
   ],
   "checkpoint_status": "CP005: Arquivos, após retorno da torre, contratos pagos",
-  "current_character": "consulta/Prilling_nivel4_estado.md",
-  "current_character_html": "fichas/Prilling_Ficha_Arcana_Nivel4.html",
+  "current_character": "consulta/Prilling_nivel5_estado.md",
+  "current_character_html": null,
   "rules_reference": "referencias/DND_2024.md",
   "combat_checklist": "regras/CHECKLIST_COMBATE.md",
   "historical_archives_checkpoint": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json",
