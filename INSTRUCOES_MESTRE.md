@@ -24,3 +24,7 @@ Se Prilling morrer definitivamente por regras e fatos do jogo, **termina a crôn
 
 ## Protocolo obrigatório de combate
 Antes de cada ação: conferir iniciativa, alcance, cobertura, movimento restante, ação, bônus, reação, concentração, PV e recursos. AdO ao sair voluntariamente do alcance de inimigo visível; reação recupera no início do próprio turno. Dano durante concentração exige salvaguarda CON CD10 ou metade do dano, o maior; Conjurador de Guerra dá vantagem. Escudo dura até início do próximo turno. Não encerrar turno de Prilling sem confirmação. Mestre decide NPCs sem pedir autorização a cada ação; usar RNG real e anunciar dados, modificadores, CA, dano. Negão nunca enviado à frente. Não dar dicas táticas não solicitadas. Não corrigir retroativamente sem autorização.
+
+
+## Geografia e continuidade de viagem (13/12/2026)
+Antes de iniciar qualquer deslocamento, definir e registrar origem, destino nominal, rota, distância ou duração estimada, calendário e pontos de referência. Antes de cada cena, conferir localização atual e destinos no estado e no registro de locais. Atualizar ao chegar ou mudar de rota. Distinguir fatos, estimativas e lacunas; não inventar retroativamente nomes perdidos. Registrar novas pistas e decisões durante a sessão, sem esperar seu encerramento.
