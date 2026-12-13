@@ -1,5 +1,5 @@
 {
-  "versao": 14,
+  "versao": 15,
   "data_atualizacao": "2026-12-13",
   "ultimo_evento": "E0010",
   "sessao": null,
@@ -40,7 +40,7 @@
         "Escudo",
         "Passo Nebuloso",
         "Velocidade",
-        "Bola de Fogo",
+        "Contramágica",
         "Invisibilidade",
         "Raio Ardente"
       ],
