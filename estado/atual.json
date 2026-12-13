@@ -1,12 +1,12 @@
 {
-  "versao": 16,
+  "versao": 17,
   "data_atualizacao": "2026-12-13",
   "ultimo_evento": "E0010",
   "sessao": null,
-  "fase": "combate_pausado",
+  "fase": "exploracao_pausada",
   "data_harptos": null,
-  "hora": "quarto dia, após 12h40, rodada 10",
-  "local": "Torre de vigia de Valdren — térreo, junto à escada",
+  "hora": "quarto dia, após combate R14 e captura no subsolo; hora exata desconhecida",
+  "local": "Torre de Valdren — corredor subterrâneo, fora da sala esquerda aberta",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
@@ -14,7 +14,7 @@
       "nivel": 5,
       "pv": 45,
       "pv_max": 45,
-      "ca": 17,
+      "ca": 15,
       "inteligencia": 16,
       "destreza": 14,
       "forca": 8,
@@ -29,7 +29,7 @@
         "nivel3": 0
       },
       "talento": "Conjurador de Guerra (Mago de Guerra / War Caster), confirmado pelo jogador em 11/12/2026",
-      "concentracao": "Velocidade R2–R11",
+      "concentracao": null,
       "armadura_arcana": "ativa desde ~11h",
       "reacao": "disponível",
       "iniciativa_calculada": 5,
@@ -92,7 +92,12 @@
         "Rubi de 50 PO",
         "Cajado arcano grisalho não identificado",
         "Caderno de pesquisa e cinco folhas arcanas de Valdren",
-        "Corneta emprestada da guarda"
+        "Corneta emprestada da guarda",
+        "Chave de ferro",
+        "Chave pequena de bronze",
+        "Bolsa de componentes mágicos",
+        "Anel de prata da Ordem da Vigília",
+        "Bilhete lacrado não lido"
       ],
       "ouro_delta_sessao_po": 182,
       "saque_torre": [
@@ -204,7 +209,7 @@
       "pv": null,
       "pv_max": 9,
       "ca": 12,
-      "estado": "ativo, acompanha Prilling",
+      "estado": "ativo, junto a Prilling no corredor",
       "papel": "familiar celestial",
       "fonte": "fichas/Negão_Registro_Oficial_v1.1.html"
     }
@@ -246,15 +251,12 @@
   ],
   "relacoes": [],
   "efeitos": [],
-  "iniciativa": {
-    "Prilling": 25,
-    "rodada": 10
-  },
+  "iniciativa": null,
   "cena_atual": {
-    "titulo": "Invasão de Valdren",
-    "descricao": "Três guardas contra dois homens armados no térreo; três prisioneiros estáveis nos andares superiores. Ação adicional usada; ação principal disponível.",
-    "aguardando": "Decisão do jogador; não avançar turno",
-    "registro": "sessoes/2026-12-13-valdren-invasao.md"
+    "titulo": "Valdren — sala esquerda do subsolo",
+    "descricao": "Laboratório assegurado, dois pesquisadores rendidos e amarrados; mecanismo desativado, três cristais azuis intactos. Porta esquerda aberta; Prilling fora, cristal violeta sobre bancada.",
+    "aguardando": "Decisão do jogador; não avançar",
+    "registro": "sessoes/2026-12-13-valdren-subsolo.md"
   },
   "pendencias": [
     "Saldo confirmado 34 PO; inventário histórico não reconciliado; XP posterior a 2825 não confirmado; data ficcional exata desconhecida.",
@@ -267,7 +269,8 @@
     "XP adjudicado: 900+200+600+250+500+300+300+750=3800; base 2825; verificar duplicidade histórica antes de novo crédito.",
     "Espólios da pedreira 205 PO e 35 PP mais equipamento, divisão não definida; três cargas do kit e três óleos usados nesta sessão; saldo inicial de consumíveis não confirmado. Detalhes em sessoes/2026-12-12-checkpoint.md.",
     "Saldo de 114 PO e 3 PC preserva pagamento narrado; cálculo exato de 70% de 223 PO e 59 PP seria 160 PO 2 PP 3 PC. Equipamentos ainda não avaliados; 45 PO carga roubada pendentes.",
-    "Kit saldo inicial desconhecido: três cargas usadas nesta operação; óleo 11 provisório; XP Valdren pendente; identidade grisalho não confirmada; Negão posição não confirmada."
+    "Kit saldo inicial desconhecido: três cargas usadas nesta operação; óleo 11 provisório; XP Valdren pendente; identidade grisalho não confirmada; Negão posição não confirmada.",
+    "PV e fichas originais dos combatentes não recuperados; estabilidade dos dois inimigos do térreo não confirmada; XP novo pendente; cristal violeta não examinado; bilhete não lido."
   ],
   "ultima_acoes_confirmadas": [
     "Âncora de Prata: Percepção 5 na plataforma; Enganação 6 com estalajadeiro. Edrin (nome narrado) saiu ontem de manhã buscando barqueiro; pescadores desapareceram há dois dias; grimório há três noites. Arquivos por volta de 09:55; trecho intermediário até torre não recuperado.",
@@ -275,9 +278,10 @@
     "Humano possuído desce do terceiro andar, pede ajuda. Cinco cristais: dois vitais e três de mutação. Arcanismo vantagem 12/16 confirma precedente D09. Iniciativa 17+5=22 contra 12 narrado. R1 óleo 8/16+2=18, recuo 9m; R2 Fire Bolt 17+5, dano 8+5=13; R3 19+5, dano 1+5=6; R4 19+5, dano 8+5=13, acumulado 32. R5 Furtividade 7 rerrolado 16+2=18; R6 espera; R7 distração pedra Enganação 19; R8 aproximação 2 rerrolado 17+2=19; R9 adaga vantagem 7/18+4=22, dano 4+2=6, acumulado 38; nocaute a 1 PV. Dois usos de Distorção Cronal gastos. Distâncias narradas tiveram correções; combate encerrado, não reabrir.",
     "Arcanismo vantagem 16/20, remove três cristais de mutação, preserva dois vitais. Homem inconsciente, amarrado, acomodado de lado. Primeiro andar Investigação 11+3=14; segundo 18+3=21; terceiro Percepção 2, Furtividade 13+2=15, Investigação 2+3=5. Torre três andares. Percepção 1 na janela, reforços não avistados.",
     "Prilling transporta homem pela trilha; Percepção 14, encontra quatro guardas enviados após contato com marinheiros. Dois levam paciente aos Arquivos, dois asseguram torre. Mirabel recebe paciente; grimório roubado entregue; contratos pagos 60 e 80 PO. Negão não teve reencontro confirmado. Pergaminhos Invisibilidade, Teia e Contramágica confirmados pelo jogador; nenhuma transcrição nova.",
-    "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos."
+    "Após CP005: documentos, segundo grimório e oito chaves entregues a Mirabel para investigar D09; quatro contratos aceitos (escolta 50, inventor 70, minas 90, carga 45 PO); descanso longo e transcrições concluídos.",
+    "Continuação R10–R14 e subsolo: consultar sessoes/2026-12-13-valdren-subsolo.md. Pausa fora da sala esquerda, sem entrar."
   ],
-  "observacao": "Checkpoint atual da invasão; detalhes em sessoes/2026-12-13-valdren-invasao.md. Campos históricos preservados.",
+  "observacao": "Checkpoint de pausa no subsolo. Consultar ficha oficial nível 5 e registro da sessão antes de retomar; jogador rola apenas Prilling. Campos históricos preservados.",
   "mundo_inicial": {
     "ano_DR": 1496,
     "mes": "Mirtul",
