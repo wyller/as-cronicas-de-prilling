@@ -1,12 +1,12 @@
 {
-  "versao": 12,
-  "data_atualizacao": "2026-12-12",
+  "versao": 13,
+  "data_atualizacao": "2026-12-13",
   "ultimo_evento": "E0010",
   "sessao": null,
   "fase": "cidade_guarnicao",
   "data_harptos": null,
   "hora": "terceiro dia, após chegada e ritual; hora exata não confirmada",
-  "local": "Sala reservada da guarnição da cidade de destino",
+  "local": "Porto de Valdren, Lantan — sala reservada da guarnição",
   "grupo_formado": false,
   "prilling_vivo": true,
   "personagens": {
@@ -236,8 +236,8 @@
   "efeitos": [],
   "iniciativa": null,
   "cena_atual": {
-    "titulo": "Selo renovado",
-    "descricao": "Caixa fechada sobre mesa, contenção renovada por sete dias; Negão ao lado, guarda na porta; dez prisioneiros entregues à guarda.",
+    "titulo": "Análise das cartas após interrogatórios",
+    "descricao": "Prilling e Negãozinho na sala reservada, duas cartas à mesa; Silas e contratante reconduzidos às celas. Comandante concordou em vigiar o moinho no quarto dia.",
     "aguardando": "Decisão do jogador; não avançar."
   },
   "pendencias": [
@@ -273,5 +273,11 @@
   },
   "ficha_reconstruida": "fichas/Prilling_Nivel4_CP002_RECONSTRUIDA.html",
   "checkpoint_vigente": "checkpoints/CP006_2026-12-12.json",
-  "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json"
+  "checkpoint_historico_arquivos": "checkpoints/CP_ARQUIVOS_2026-12-09_RECUPERADO.json",
+  "geografia_atual": {
+    "origem": "Sambar",
+    "destino": "Porto de Valdren",
+    "definicao": "Nome e natureza de cidade comercial fortificada aprovados pelo jogador em 13/12/2026; nova definição de campanha.",
+    "distancia": null
+  }
 }
