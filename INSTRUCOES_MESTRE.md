@@ -28,3 +28,7 @@ Antes de cada ação: conferir iniciativa, alcance, cobertura, movimento restant
 
 ## Geografia e continuidade de viagem (13/12/2026)
 Antes de iniciar qualquer deslocamento, definir e registrar origem, destino nominal, rota, distância ou duração estimada, calendário e pontos de referência. Antes de cada cena, conferir localização atual e destinos no estado e no registro de locais. Atualizar ao chegar ou mudar de rota. Distinguir fatos, estimativas e lacunas; não inventar retroativamente nomes perdidos. Registrar novas pistas e decisões durante a sessão, sem esperar seu encerramento.
+
+
+## Qualidade dos registros — preferência explícita do jogador (13/12/2026)
+Priorizar registros extensos, completos e organizados em vez de resumos excessivamente curtos. Registrar cronologia, diálogos relevantes, decisões, testes e modificadores, consequências, recursos, NPCs, locais, rotas, prazos, pistas e hipóteses separadamente. Preservar fontes e divergências. Em revisão futura, aprimorar e expandir registros antigos com evidências disponíveis, sem preencher lacunas com invenções. Manter índices e referências cruzadas para recuperação rápida. Não reduzir detalhes apenas para economizar espaço.
