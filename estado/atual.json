@@ -21,8 +21,8 @@
       "proficiencia": 3,
       "ataque_magico": 6,
       "cd": 14,
-      "xp_ultimo_confirmado": 12025,
-      "xp_pendente": "XP total adjudicado por marcos narrativos e encontros sem ND: 7825 anterior + 2400 Torre de Valdren (invasão e subsolo) + 1800 moinho e segunda âncora = 12025. Não somar novamente por cada captura ou resgate dos mesmos encontros. Revisão futura somente com novas evidências, não há XP pendente desses encontros.",
+      "xp_ultimo_confirmado": 9675,
+      "xp_pendente": "Auditoria conservadora de 14/12: base histórica 7825 + Torre de Valdren 1000 + moinho e segunda âncora 850 = 9675 XP. Recompensas por desafio narrativo, pois NDs/fichas inimigos não preservados. Revisão dos XP anteriores à base histórica não realizada; sem duplicar salvamentos/capturas.",
       "espacos": {
         "nivel1": 2,
         "nivel2": 0,
@@ -302,5 +302,5 @@
     "definicao": "Nome e natureza de cidade comercial fortificada aprovados pelo jogador em 13/12/2026; nova definição de campanha.",
     "distancia": null
   },
-  "checkpoint_xp_sessao": "Auditoria 14/12: +2400 XP Torre de Valdren (1400 combate andar superior/térreo, 500 subsolo e neutralização, 500 infiltração/evidências); +1800 moinho/segunda âncora já lançado; total 12025, nível 5, faltam 1975 para nível 6."
+  "checkpoint_xp_sessao": "Auditoria revisada: Torre Valdren 1000 (600 combates com aliados, 250 subsolo, 150 pistas); moinho 350 (200 encontro,150 ritual); posto/segunda âncora 500 (250 combates,150 desativação,100 resgate/pistas). Total 9675; nível 5, faltam 4325 para 6."
 }
