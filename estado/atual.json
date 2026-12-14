@@ -21,8 +21,8 @@
       "proficiencia": 3,
       "ataque_magico": 6,
       "cd": 14,
-      "xp_ultimo_confirmado": 7825,
-      "xp_pendente": "Base 6625 sujeita à auditoria histórica anterior; crédito E0010 de 1200 XP.",
+      "xp_ultimo_confirmado": 9625,
+      "xp_pendente": "XP da sessão moinho/segunda âncora +1800 registrado em sessoes/2026-12-14-moinho-e-segunda-ancora.md; XP anterior da invasão de Valdren ainda sujeito a auditoria, não incluído.",
       "espacos": {
         "nivel1": 2,
         "nivel2": 0,
@@ -301,5 +301,6 @@
     "destino": "Porto de Valdren",
     "definicao": "Nome e natureza de cidade comercial fortificada aprovados pelo jogador em 13/12/2026; nova definição de campanha.",
     "distancia": null
-  }
+  },
+  "checkpoint_xp_sessao": "2026-12-14: +1800 XP, saldo 9625, nível 5; restante para nível 6 4375."
 }
