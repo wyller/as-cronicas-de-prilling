@@ -17,3 +17,6 @@ Com o capitão supervisionando, Prilling e o batedor vasculham escritório, dep�
 
 ## Ponto de pausa
 Grupo reunido no moinho, trabalhadores resgatados, Supervisor e guardas sob custódia. Prilling deseja concluir a busca por loot do moinho e encerrar a sessão. O saque específico do moinho precisa ser resolvido e registrado em adendo.
+
+## XP adjudicado no encerramento
+Recompensa de desafios da sessão (sem duplicar XP por cada inimigo): interrupção do ritual do moinho e captura do grupo: **400 XP**; infiltração e desligamento seguro da segunda âncora: **500 XP**; resgate dos quatro trabalhadores e estabilização de Elias: **400 XP**; investigação do Supervisor, Conselho do Véu e Observatório: **500 XP**. **Total novo: 1.800 XP**. Saldo anterior confirmado: **7.825 XP**. **Novo total: 9.625 XP**, nível 5 (nível 6 aos 14.000 XP; faltam 4.375 XP). Esta adjudicação cobre apenas os desafios descritos aqui; XP pendente da invasão anterior de Valdren não foi somado e exige auditoria para evitar duplicidade.
