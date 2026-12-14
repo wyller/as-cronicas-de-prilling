@@ -10,8 +10,10 @@ Prilling (mago de Cronurgia nível 5) e soldados investigaram instalação subte
 - Documentos: carta do Conselho do Véu, mapa ligando moinho, instalação e Observatório, registros de transporte e trabalhadores, caderno do Supervisor. O Véu seria aberto mediante ativação simultânea de três âncoras.
 - Kit de curandeiro: uma utilização consumida no Supervisor. Mísseis Mágicos de 1º círculo lançados duas vezes durante combate contra Supervisor; demais usos devem ser conferidos na ficha oficial antes de atualizar recursos. Não houve descanso longo confirmado.
 
-## Loot do moinho — pendente de auditoria
-Ao encerrar, o jogador solicitou vasculhar/saquear o moinho também. O inventário e conteúdo prévio do moinho não estavam descritos no trecho disponível. Não atribuir moedas ou itens adicionais ao inventário sem uma busca narrativa e conferência da ficha/registro anterior. Separar achados do moinho dos da instalação para evitar duplicidade.
+## Busca final no moinho — achados da cena atual
+Com o capitão supervisionando, Prilling e o batedor vasculham escritório, depósito e sacos deixados pelos ocupantes hostis. Encontram uma bolsa com **12 PO e 8 PP**, duas poções de cura comuns lacradas, uma caixa com ferramentas de carpinteiro e um livro-caixa com entregas ao posto subterrâneo. O material de manutenção e ferramentas do moinho permanecem com os moradores; as duas poções e moedas são recolhidas por Prilling. Esses são achados narrados agora, não itens previamente confirmados na ficha oficial; verificar duplicidades em auditoria futura.
+
+**Totais de moedas da sessão, contando moinho e instalação:** 105 PO e 135 PP. Não somar novamente ao inventário caso algum item já conste na ficha.
 
 ## Ponto de pausa
 Grupo reunido no moinho, trabalhadores resgatados, Supervisor e guardas sob custódia. Prilling deseja concluir a busca por loot do moinho e encerrar a sessão. O saque específico do moinho precisa ser resolvido e registrado em adendo.
